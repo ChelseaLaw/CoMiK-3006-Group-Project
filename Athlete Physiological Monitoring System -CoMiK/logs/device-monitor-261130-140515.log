@@ -1,0 +1,22 @@
+OK commands (* = AUTH needed):
+  INFO | AUTH <pin> | LOGOUT | TIME [YYYY-MM-DDTHH:MM:SS*] | GET
+  START* | STOP* | STATUS* | LIVE ON|OFF* | ACK*
+  SET <key> <value>*  keys: INTERVAL COUNT FORMAT OUTPUT BPMLO BPMHI UNC PNNLO PNNUNC PNNGATE ADCOFS ADCGAIN VCC PIN
+    FORMAT CSV|JSON|BOTH = files stored    OUTPUT TEXT|CSV|JSON = how live data and READ look
+  LIST* | READ <session> [count] [TEXT|CSV|JSON]*   (SET, LIST, READ only while stopped)
+OK logged in, live data on
+ERR use TIME YYYY-MM-DDTHH:MM:SS (2020-2099)
+ERR use TIME YYYY-MM-DDTHH:MM:SS (2020-2099)
+ERR use TIME YYYY-MM-DDTHH:MM:SS (2020-2099)
+ERR use TIME YYYY-MM-DDTHH:MM:SS (2020-2099)
+EVT READY sd=OK clock=NOT_SET settings=loaded store=BOTH output=TEXT - set the clock with TIME before START fw=1.1 - type HELP
+OK device=CMK-B2AE8559 firmware=1.1 state=STOPPED logged_in=no
+   time=2000-01-01T00:02:43 clock_ok=0 sd=OK session=0 stored=0 seq=0 lost_samples=0
+   READY sd=OK clock=NOT_SET settings=loaded store=BOTH output=TEXT - set the clock with TIME before START
+ERR AUTH first (or unknown command: HELP)
+OK logged in, live data on
+OK device=CMK-B2AE8559 firmware=1.1 state=STOPPED logged_in=yes
+   time=2000-01-01T00:03:02 clock_ok=0 sd=OK session=0 stored=0 seq=0 lost_samples=0
+   READY sd=OK clock=NOT_SET settings=loaded store=BOTH output=TEXT - set the clock with TIME before START
+OK time=2000-01-01T00:03:40 clock_ok=0
+ERR use TIME YYYY-MM-DDTHH:MM:SS (2020-2099)

@@ -1,0 +1,1390 @@
+ERR AUTH first (or unknown command: HELP)
+ERR AUTH first (or unknown command: HELP)
+ERR wrong PIN
+OK logged in, live data on
+OK started, session 15, files S0015.CSV and S0015.JSN (clock not set: use TIME)
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #    1  00:01:27?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 0C5B
+LIVE #    2  00:01:28?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 6E3C
+LIVE #    3  00:01:29?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 1DF1
+LIVE #    4  00:01:30?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 5F3E
+LIVE #    5  00:01:31?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 2CF3
+LIVE #    6  00:01:32?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc B8A4
+LIVE #    7  00:01:33?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc CB69
+LIVE #    8  00:01:34?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 7A1F
+LIVE #    9  00:01:35?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 09D2
+LIVE #   10  00:01:36?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc FC23
+LIVE #   11  00:01:37?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 8FEE
+LIVE #   12  00:01:38?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc ED89
+LIVE #   13  00:01:39?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 9E44
+LIVE #   14  00:01:40?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 0B77
+LIVE #   15  00:01:41?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 78BA
+LIVE #   16  00:01:42?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc ECED
+LIVE #   17  00:01:43?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 9F20
+LIVE #   18  00:01:44?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 2E56
+LIVE #   19  00:01:45?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 5D9B
+LIVE #   20  00:01:46?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc F2B6
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #   21  00:01:47?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 817B
+LIVE #   22  00:01:48?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc E31C
+LIVE #   23  00:01:49?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 90D1
+LIVE #   24  00:01:50?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc D21E
+LIVE #   25  00:01:51?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc A1D3
+ERR unknown command (HELP)
+LIVE #   26  00:01:52?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 3584
+LIVE #   27  00:01:53?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 4649
+LIVE #   28  00:01:54?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc F73F
+LIVE #   29  00:01:55?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 84F2
+LIVE #   30  00:01:56?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 7142
+LIVE #   31  00:01:57?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 028F
+LIVE #   32  00:01:58?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 60E8
+LIVE #   33  00:01:59?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 1325
+LIVE #   34  00:02:00?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 1243
+LIVE #   35  00:02:01?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 618E
+LIVE #   36  00:02:02?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc F5D9
+LIVE #   37  00:02:03?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 8614
+LIVE #   38  00:02:04?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 3762
+LIVE #   39  00:02:05?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 44AF
+LIVE #   40  00:02:06?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 5EB8
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #   41  00:02:07?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 2D75
+LIVE #   42  00:02:08?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 4F12
+LIVE #   43  00:02:09?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 3CDF
+LIVE #   44  00:02:10?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 7E10
+LIVE #   45  00:02:11?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 0DDD
+LIVE #   46  00:02:12?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 998A
+LIVE #   47  00:02:13?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc EA47
+LIVE #   48  00:02:14?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 5B31
+LIVE #   49  00:02:15?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 28FC
+LIVE #   50  00:02:16?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc DD4C
+LIVE #   51  00:02:17?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc AE81
+LIVE #   52  00:02:18?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc CCE6
+LIVE #   53  00:02:19?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc BF2B
+LIVE #   54  00:02:20?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc B0B0
+LIVE #   55  00:02:21?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc C37D
+LIVE #   56  00:02:22?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 572A
+LIVE #   57  00:02:23?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 24E7
+LIVE #   58  00:02:24?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 9591
+LIVE #   59  00:02:25?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc E65C
+LIVE #   60  00:02:25?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 74FD
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #   61  00:02:26?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc DE27
+LIVE #   62  00:02:27?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 9367
+LIVE #   63  00:02:28?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc CF8D
+LIVE #   64  00:02:28?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 1B4C
+LIVE #   65  00:02:29?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 6881
+LIVE #   66  00:02:30?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 5754
+LIVE #   67  00:02:31?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 2499
+LIVE #   68  00:02:31?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 0A6C
+LIVE #   69  00:02:32?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc A0B6
+LIVE #   70  00:02:33?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 8C11
+LIVE #   71  00:02:33?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 1B47
+LIVE #   72  00:02:34?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 2D1F
+LIVE #   73  00:02:35?  BPM  51.9   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc 3421
+LIVE #   74  00:02:35?  BPM  52.2   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc D110
+LIVE #   75  00:02:36?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 20C9
+LIVE #   76  00:02:37?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 6D89
+LIVE #   77  00:02:37?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc FADF
+LIVE #   78  00:02:38?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 1F96
+LIVE #   79  00:02:39?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 6C5B
+LIVE #   80  00:02:39?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 3195
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #   81  00:02:40?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc E731
+LIVE #   82  00:02:41?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc AA71
+LIVE #   83  00:02:41?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 3D27
+LIVE #   84  00:02:42?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc D46A
+LIVE #   85  00:02:42?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 433C
+LIVE #   86  00:02:43?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 0E7C
+LIVE #   87  00:02:44?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 06A9
+LIVE #   88  00:02:45?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc CCC7
+LIVE #   89  00:02:45?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 5B91
+LIVE #   90  00:02:46?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc AE21
+LIVE #   91  00:02:46?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 3977
+LIVE #   92  00:02:47?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 7437
+LIVE #   93  00:02:48?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 28DD
+LIVE #   94  00:02:48?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc FC1C
+LIVE #   95  00:02:49?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 8FD1
+LIVE #   96  00:02:50?  BPM  52.7   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc 519F
+LIVE #   97  00:02:50?  BPM  52.7   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc F4C1
+LIVE #   98  00:02:51?  BPM  52.7   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc E2C7
+LIVE #   99  00:02:51?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 7A6A
+LIVE #  100  00:02:52?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 0FC0
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #  101  00:02:53?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 7C0D
+LIVE #  102  00:02:53?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc D5D6
+LIVE #  103  00:02:54?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc DD03
+LIVE #  104  00:02:55?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc ED59
+LIVE #  105  00:02:55?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 7A0F
+LIVE #  106  00:02:56?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc EE58
+LIVE #  107  00:02:57?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 9D95
+LIVE #  108  00:02:57?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc B360
+LIVE #  109  00:02:58?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc EF8A
+LIVE #  110  00:02:59?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc C32D
+LIVE #  111  00:02:59?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 547B
+LIVE #  112  00:03:00?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 49E6
+LIVE #  113  00:03:01?  BPM  52.8   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc 4FE7
+LIVE #  114  00:03:01?  BPM  52.8   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc 051E
+LIVE #  115  00:03:02?  BPM  52.8   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc CBBE
+LIVE #  116  00:03:02?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc EDEB
+LIVE #  117  00:03:03?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 9E26
+LIVE #  118  00:03:04?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 2F50
+LIVE #  119  00:03:04?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc B806
+LIVE #  120  00:03:05?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc CE3C
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #  121  00:03:06?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 64E6
+LIVE #  122  00:03:06?  BPM 109.1   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc 995B
+LIVE #  123  00:03:07?  BPM 109.0   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc 3C81
+LIVE #  124  00:03:08?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc A18D
+LIVE #  125  00:03:08?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 36DB
+LIVE #  126  00:03:09?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 7B9B
+LIVE #  127  00:03:10?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 7AC3
+LIVE #  128  00:03:10?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 5436
+LIVE #  129  00:03:11?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 27FB
+LIVE #  130  00:03:12?  BPM  94.4   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc 476E
+LIVE #  131  00:03:12?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 451D
+LIVE #  132  00:03:13?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 085D
+LIVE #  133  00:03:14?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 0088
+LIVE #  134  00:03:14?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc D449
+LIVE #  135  00:03:15?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc A784
+LIVE #  136  00:03:16?  BPM  68.7   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc 9F90
+LIVE #  137  00:03:17?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 401E
+LIVE #  138  00:03:17?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 6EEB
+LIVE #  139  00:03:18?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 3201
+LIVE #  140  00:03:18?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 159A
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #  141  00:03:19?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 6657
+LIVE #  142  00:03:20?  BPM  68.9   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc 3F9E
+LIVE #  143  00:03:21?  BPM  68.8   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc 4C5B
+LIVE #  144  00:03:21?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc B3DA
+LIVE #  145  00:03:22?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 1900
+LIVE #  146  00:03:23?  BPM  79.4   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc F0E6
+LIVE #  147  00:03:23?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc C316
+LIVE #  148  00:03:24?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 7260
+LIVE #  149  00:03:25?  BPM  80.1   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc 59DC
+LIVE #  150  00:03:25?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc C991
+LIVE #  151  00:03:26?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 634B
+LIVE #  152  00:03:27?  BPM  80.1   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc 2A51
+LIVE #  153  00:03:27?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc B95D
+LIVE #  154  00:03:28?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc A620
+LIVE #  155  00:03:29?  BPM  80.1   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc 9225
+LIVE #  156  00:03:29?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 7C36
+LIVE #  157  00:03:30?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 7D6E
+LIVE #  158  00:03:31?  BPM  80.1   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc 33C1
+LIVE #  159  00:03:31?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 2056
+LIVE #  160  00:03:32?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 8F7B
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #  161  00:03:33?  BPM  80.2   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc 7C1C
+LIVE #  162  00:03:33?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 556D
+LIVE #  163  00:03:34?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 5DB8
+LIVE #  164  00:03:35?  BPM  80.2   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc BB84
+LIVE #  165  00:03:35?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc FAB4
+LIVE #  166  00:03:36?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 6EE3
+LIVE #  167  00:03:37?  BPM  80.1   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc 0961
+LIVE #  168  00:03:37?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 33DB
+LIVE #  169  00:03:38?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 6F31
+LIVE #  170  00:03:38?  BPM  80.1   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc 2CF0
+LIVE #  171  00:03:39?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc D4C0
+LIVE #  172  00:03:40?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 3CE9
+LIVE #  173  00:03:40?  BPM  80.1   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc 5F7C
+LIVE #  174  00:03:41?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 9BE5
+LIVE #  175  00:03:42?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 313F
+LIVE #  176  00:03:42?  BPM  80.1   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc 024C
+LIVE #  177  00:03:43?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc EB29
+LIVE #  178  00:03:44?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 5A5F
+LIVE #  179  00:03:44?  BPM  80.1   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc E51C
+LIVE #  180  00:03:45?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 745C
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #  181  00:03:46?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc DE86
+LIVE #  182  00:03:46?  BPM  80.1   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc B78D
+LIVE #  183  00:03:47?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 0490
+LIVE #  184  00:03:48?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 1BED
+LIVE #  185  00:03:48?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 8CBB
+LIVE #  186  00:03:49?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc C1FB
+LIVE #  187  00:03:50?  BPM  80.1   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc 9EB1
+LIVE #  188  00:03:50?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc EE56
+LIVE #  189  00:03:51?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 9D9B
+LIVE #  190  00:03:52?  BPM  80.0   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc D262
+LIVE #  191  00:03:52?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc FF7D
+LIVE #  192  00:03:53?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc B23D
+LIVE #  193  00:03:53?  BPM  80.1   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc FB3A
+LIVE #  194  00:03:54?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 6E29
+LIVE #  195  00:03:55?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 1DE4
+LIVE #  196  00:03:55?  BPM  80.1   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc 3CA2
+LIVE #  197  00:03:56?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 1EE5
+LIVE #  198  00:03:57?  BPM  82.4   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc 8FF4
+LIVE #  199  00:03:57?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 43DD
+LIVE #  200  00:03:58?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc E7F8
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #  201  00:03:59?  BPM 120.3   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc 6FF0
+LIVE #  202  00:03:59?  BPM 121.5   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc 8757
+LIVE #  203  00:04:00?  BPM 121.4   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc 59FF
+LIVE #  204  00:04:01?  BPM 121.4   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc A7D5
+LIVE #  205  00:04:01?  BPM 121.7   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc 1CE8
+LIVE #  206  00:04:02?  BPM 122.2   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc BC96
+LIVE #  207  00:04:03?  BPM 121.8   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc B684
+LIVE #  208  00:04:03?  BPM 121.5   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc DD2E
+LIVE #  209  00:04:04?  BPM 121.6   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc CF2D
+LIVE #  210  00:04:05?  BPM 121.5   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc 49D9
+LIVE #  211  00:04:05?  BPM 121.4   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc 02A7
+LIVE #  212  00:04:06?  BPM 121.3   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc 0C4F
+LIVE #  213  00:04:07?  BPM 121.4   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc A971
+LIVE #  214  00:04:07?  BPM 121.4   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc B9FF
+LIVE #  215  00:04:08?  BPM 121.5   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc 5E78
+LIVE #  216  00:04:09?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 436B
+LIVE #  217  00:04:09?  BPM 141.1   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc FAB2
+LIVE #  218  00:04:10?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 6CC6
+LIVE #  219  00:04:11?  BPM 152.2   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc EDD8
+LIVE #  220  00:04:11?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 8DAA
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #  221  00:04:12?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 2770
+LIVE #  222  00:04:13?  BPM 158.6   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc BB34
+LIVE #  223  00:04:13?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc FD66
+LIVE #  224  00:04:14?  BPM 159.0   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc 8C9C
+LIVE #  225  00:04:15?  BPM 159.3   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc D905
+LIVE #  226  00:04:15?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 6C32
+LIVE #  227  00:04:16?  BPM 159.4   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc 6CA2
+LIVE #  228  00:04:17?  BPM 159.9   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc E9AC
+LIVE #  229  00:04:18?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 506C
+LIVE #  230  00:04:19?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 7CCB
+LIVE #  231  00:04:20?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 30C7
+LIVE #  232  00:04:21?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 7D87
+LIVE #  233  00:04:22?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc D75D
+LIVE #  234  00:04:23?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc E707
+LIVE #  235  00:04:24?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc EFD2
+LIVE #  236  00:04:25?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc A292
+LIVE #  237  00:04:26?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 0848
+LIVE #  238  00:04:27?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc C226
+LIVE #  239  00:04:28?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 9ECC
+LIVE #  240  00:04:29?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 5DCC
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #  241  00:04:30?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 5C94
+LIVE #  242  00:04:31?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 11D4
+LIVE #  243  00:04:32?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc BB0E
+LIVE #  244  00:04:33?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 8B54
+LIVE #  245  00:04:34?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 8381
+LIVE #  246  00:04:35?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc CEC1
+LIVE #  247  00:04:36?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 641B
+LIVE #  248  00:04:37?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc AE75
+LIVE #  249  00:04:38?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc F29F
+LIVE #  250  00:04:39?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc DE38
+LIVE #  251  00:04:40?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 089C
+LIVE #  252  00:04:41?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 45DC
+LIVE #  253  00:04:42?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc EF06
+LIVE #  254  00:04:43?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc DF5C
+LIVE #  255  00:04:44?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc D789
+LIVE #  256  00:04:45?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 9AC9
+LIVE #  257  00:04:46?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 3013
+LIVE #  258  00:04:47?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc FA7D
+LIVE #  259  00:04:48?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc A697
+LIVE #  260  00:04:49?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc D0AD
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #  261  00:04:50?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc D1F5
+LIVE #  262  00:04:51?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 9CB5
+LIVE #  263  00:04:52?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 366F
+LIVE #  264  00:04:53?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 0635
+LIVE #  265  00:04:54?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 0EE0
+LIVE #  266  00:04:55?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 43A0
+LIVE #  267  00:04:56?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc E97A
+LIVE #  268  00:04:57?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 2314
+LIVE #  269  00:04:58?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 7FFE
+LIVE #  270  00:04:59?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 5359
+LIVE #  271  00:05:00?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 7049
+LIVE #  272  00:05:01?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 3D09
+LIVE #  273  00:05:02?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 97D3
+LIVE #  274  00:05:03?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc A789
+LIVE #  275  00:05:04?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc AF5C
+LIVE #  276  00:05:05?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc E21C
+LIVE #  277  00:05:06?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 48C6
+LIVE #  278  00:05:07?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 82A8
+LIVE #  279  00:05:08?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc DE42
+LIVE #  280  00:05:09?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 6717
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #  281  00:05:10?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 664F
+LIVE #  282  00:05:11?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 2B0F
+LIVE #  283  00:05:12?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 81D5
+LIVE #  284  00:05:13?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc B18F
+LIVE #  285  00:05:14?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc B95A
+LIVE #  286  00:05:15?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc F41A
+LIVE #  287  00:05:16?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 5EC0
+LIVE #  288  00:05:17?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 94AE
+LIVE #  289  00:05:18?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc C844
+LIVE #  290  00:05:19?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc E4E3
+LIVE #  291  00:05:20?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc A8EF
+LIVE #  292  00:05:21?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc E5AF
+LIVE #  293  00:05:22?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 4F75
+LIVE #  294  00:05:23?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 7F2F
+LIVE #  295  00:05:24?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 77FA
+LIVE #  296  00:05:25?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 3ABA
+LIVE #  297  00:05:26?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 9060
+LIVE #  298  00:05:27?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 5A0E
+LIVE #  299  00:05:28?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 06E4
+LIVE #  300  00:05:29?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc EB59
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #  301  00:05:30?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc EA01
+LIVE #  302  00:05:31?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc A741
+LIVE #  303  00:05:32?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 0D9B
+LIVE #  304  00:05:33?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 3DC1
+LIVE #  305  00:05:34?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 3514
+LIVE #  306  00:05:35?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 7854
+LIVE #  307  00:05:36?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc D28E
+LIVE #  308  00:05:37?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 18E0
+LIVE #  309  00:05:38?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 440A
+LIVE #  310  00:05:39?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 68AD
+LIVE #  311  00:05:40?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc BE09
+LIVE #  312  00:05:41?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc F349
+LIVE #  313  00:05:42?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 5993
+LIVE #  314  00:05:43?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 69C9
+LIVE #  315  00:05:44?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 611C
+LIVE #  316  00:05:45?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 2C5C
+LIVE #  317  00:05:46?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 8686
+LIVE #  318  00:05:47?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 4CE8
+LIVE #  319  00:05:48?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 1002
+LIVE #  320  00:05:49?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 6638
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #  321  00:05:50?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 6760
+LIVE #  322  00:05:51?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 2A20
+LIVE #  323  00:05:52?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 80FA
+LIVE #  324  00:05:53?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc B0A0
+LIVE #  325  00:05:54?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc B875
+LIVE #  326  00:05:55?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc F535
+LIVE #  327  00:05:56?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 5FEF
+LIVE #  328  00:05:57?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 9581
+LIVE #  329  00:05:58?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc C96B
+LIVE #  330  00:05:59?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc E5CC
+LIVE #  331  00:06:00?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc A73D
+LIVE #  332  00:06:01?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc EA7D
+LIVE #  333  00:06:02?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 40A7
+LIVE #  334  00:06:03?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 70FD
+LIVE #  335  00:06:04?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 7828
+LIVE #  336  00:06:05?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 3568
+LIVE #  337  00:06:06?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 9FB2
+LIVE #  338  00:06:07?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 55DC
+LIVE #  339  00:06:08?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 0936
+LIVE #  340  00:06:09?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc CA36
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #  341  00:06:10?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc CB6E
+LIVE #  342  00:06:11?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 862E
+LIVE #  343  00:06:12?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 2CF4
+LIVE #  344  00:06:13?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 1CAE
+LIVE #  345  00:06:14?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 147B
+LIVE #  346  00:06:15?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 593B
+LIVE #  347  00:06:16?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc F3E1
+LIVE #  348  00:06:17?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 398F
+LIVE #  349  00:06:18?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 6565
+LIVE #  350  00:06:19?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 49C2
+LIVE #  351  00:06:20?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 05CE
+LIVE #  352  00:06:21?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 488E
+LIVE #  353  00:06:22?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc E254
+LIVE #  354  00:06:23?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc D20E
+LIVE #  355  00:06:24?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc DADB
+LIVE #  356  00:06:25?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 979B
+LIVE #  357  00:06:26?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 3D41
+LIVE #  358  00:06:27?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc F72F
+LIVE #  359  00:06:28?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc ABC5
+LIVE #  360  00:06:29?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc DDFF
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #  361  00:06:30?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc DCA7
+LIVE #  362  00:06:31?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 91E7
+LIVE #  363  00:06:32?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 3B3D
+LIVE #  364  00:06:33?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 0B67
+LIVE #  365  00:06:34?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 03B2
+LIVE #  366  00:06:35?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 4EF2
+LIVE #  367  00:06:36?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc E428
+LIVE #  368  00:06:37?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 2E46
+LIVE #  369  00:06:38?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 72AC
+LIVE #  370  00:06:39?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 5E0B
+LIVE #  371  00:06:40?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 88AF
+LIVE #  372  00:06:40?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 2174
+LIVE #  373  00:06:41?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 52B9
+LIVE #  374  00:06:42?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc BBF4
+LIVE #  375  00:06:42?  BPM 122.0   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc 601E
+LIVE #  376  00:06:43?  BPM 122.1   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc A37B
+LIVE #  377  00:06:44?  BPM 122.1   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc B10A
+LIVE #  378  00:06:44?  BPM 122.3   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc DB1A
+LIVE #  379  00:06:45?  BPM 122.2   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc 7EC0
+LIVE #  380  00:06:46?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 544D
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #  381  00:06:46?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc C31B
+LIVE #  382  00:06:47?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 8E5B
+LIVE #  383  00:06:48?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc D2B1
+LIVE #  384  00:06:48?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 0670
+LIVE #  385  00:06:49?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 75BD
+LIVE #  386  00:06:50?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 4A68
+LIVE #  387  00:06:51?  BPM 122.3   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc EC0D
+LIVE #  388  00:06:51?  BPM 122.3   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc 765E
+LIVE #  389  00:06:52?  BPM 122.4   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc 1E09
+LIVE #  390  00:06:53?  BPM 123.8   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc ACF4
+LIVE #  391  00:06:53?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 067B
+LIVE #  392  00:06:54?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 3023
+LIVE #  393  00:06:55?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 43EE
+LIVE #  394  00:06:55?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 972F
+LIVE #  395  00:06:56?  BPM 124.4   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc 3743
+LIVE #  396  00:06:57?  BPM 124.3   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc F4C2
+LIVE #  397  00:06:57?  BPM 124.2   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc BFBC
+LIVE #  398  00:06:58?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 02AA
+LIVE #  399  00:06:59?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 7167
+LIVE #  400  00:06:59?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc D380
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #  401  00:07:00?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc F090
+LIVE #  402  00:07:01?  BPM 124.0   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc A8BB
+LIVE #  403  00:07:02?  BPM 124.2   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc C07A
+LIVE #  404  00:07:02?  BPM 124.3   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc 20C5
+LIVE #  405  00:07:03?  BPM 124.3   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc 752E
+LIVE #  406  00:07:04?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 865E
+LIVE #  407  00:07:04?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 1108
+LIVE #  408  00:07:05?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc DB66
+LIVE #  409  00:07:06?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 71BC
+LIVE #  410  00:07:06?  BPM 124.0   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc 3E8A
+LIVE #  411  00:07:07?  BPM 124.0   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc 6B61
+LIVE #  412  00:07:08?  BPM 124.1   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc EA59
+LIVE #  413  00:07:08?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 3F7C
+LIVE #  414  00:07:09?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 0F26
+LIVE #  415  00:07:10?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 0E7E
+LIVE #  416  00:07:10?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc A7A5
+LIVE #  417  00:07:11?  BPM 124.0   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc 3FDA
+LIVE #  418  00:07:12?  BPM 124.0   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc 8644
+LIVE #  419  00:07:12?  BPM 124.0   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc 3D0B
+LIVE #  420  00:07:13?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 267D
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #  421  00:07:14?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 2EA8
+LIVE #  422  00:07:15?  BPM 139.8   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc 5397
+LIVE #  423  00:07:15?  BPM 175.2   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc E53A
+LIVE #  424  00:07:16?  BPM 176.6   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc 780B
+LIVE #  425  00:07:17?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 6E3E
+LIVE #  426  00:07:17?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc C7E5
+LIVE #  427  00:07:18?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 9B0F
+LIVE #  428  00:07:19?  BPM 166.2   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc B600
+LIVE #  429  00:07:19?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc C637
+LIVE #  430  00:07:20?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc D551
+LIVE #  431  00:07:21?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc A69C
+LIVE #  432  00:07:21?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 0F47
+LIVE #  433  00:07:21?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 9811
+LIVE #  434  00:07:21?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 4CD0
+LIVE #  435  00:07:22?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc E60A
+LIVE #  436  00:07:23?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc AB4A
+LIVE #  437  00:07:24?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc A39F
+LIVE #  438  00:07:24?  BPM 126.1   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc 30E8
+LIVE #  439  00:07:25?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc FEA7
+LIVE #  440  00:07:26?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc E4B0
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #  441  00:07:26?  BPM 179.1   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc D7CF
+LIVE #  442  00:07:27?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 3EA6
+LIVE #  443  00:07:28?  BPM 190.6   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc 98F2
+LIVE #  444  00:07:28?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc B68D
+LIVE #  445  00:07:29?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc C540
+LIVE #  446  00:07:30?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc FA95
+LIVE #  447  00:07:30?  BPM 114.9   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc F0AB
+LIVE #  448  00:07:31?  BPM 114.9   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc 845C
+LIVE #  449  00:07:32?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 0D77
+LIVE #  450  00:07:32?  BPM 133.1   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc B647
+LIVE #  451  00:07:33?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc B686
+LIVE #  452  00:07:34?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 80DE
+LIVE #  453  00:07:35?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc F313
+LIVE #  454  00:07:35?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 27D2
+LIVE #  455  00:07:36?  BPM 149.6   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc 650F
+LIVE #  456  00:07:37?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc C048
+LIVE #  457  00:07:37?  BPM 149.8   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc 1C9F
+LIVE #  458  00:07:38?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc B257
+LIVE #  459  00:07:39?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc C19A
+LIVE #  460  00:07:40?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 12C9
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #  461  00:07:40?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 859F
+LIVE #  462  00:07:41?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc C8DF
+LIVE #  463  00:07:42?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 6205
+LIVE #  464  00:07:43?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 525F
+LIVE #  465  00:07:44?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 5A8A
+LIVE #  466  00:07:44?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc F351
+LIVE #  467  00:07:45?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 809C
+LIVE #  468  00:07:46?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 93E5
+LIVE #  469  00:07:47?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc E028
+LIVE #  470  00:07:47?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 2814
+LIVE #  471  00:07:48?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 74FE
+LIVE #  472  00:07:49?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 39BE
+LIVE #  473  00:07:50?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 38E6
+LIVE #  474  00:07:51?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 08BC
+LIVE #  475  00:07:51?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 9FEA
+LIVE #  476  00:07:52?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 0BBD
+LIVE #  477  00:07:53?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 7870
+LIVE #  478  00:07:54?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc C906
+LIVE #  479  00:07:54?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 5E50
+LIVE #  480  00:07:55?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc E705
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #  481  00:07:56?  BPM 171.7   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc EB72
+LIVE #  482  00:07:56?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc E404
+LIVE #  483  00:07:57?  BPM 161.9   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc 4714
+LIVE #  484  00:07:58?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 88B4
+LIVE #  485  00:07:58?  BPM 162.1   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc EF96
+LIVE #  486  00:07:59?  BPM 171.9   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc A68E
+LIVE #  487  00:07:59?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc C5F4
+LIVE #  488  00:08:00?  BPM 165.7   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc 84C6
+LIVE #  489  00:08:01?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 190C
+LIVE #  490  00:08:01?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc D130
+LIVE #  491  00:08:02?  BPM 193.5   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc AA92
+LIVE #  492  00:08:03?  BPM 199.5   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc 4F19
+LIVE #  493  00:08:03?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc A1FC
+LIVE #  494  00:08:04?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc EABE
+LIVE #  495  00:08:04?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 7DE8
+LIVE #  496  00:08:05?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 30A8
+LIVE #  497  00:08:06?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 9A72
+LIVE #  498  00:08:06?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc B487
+LIVE #  499  00:08:07?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc C74A
+LIVE #  500  00:08:08?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 05D0
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #  501  00:08:08?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 9286
+LIVE #  502  00:08:09?  BPM 136.4   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc F933
+LIVE #  503  00:08:09?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 4890
+LIVE #  504  00:08:10?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 0A5F
+LIVE #  505  00:08:11?  BPM 142.7   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc 8BA4
+LIVE #  506  00:08:11?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc D049
+LIVE #  507  00:08:12?  BPM 189.7   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc 8577
+LIVE #  508  00:08:13?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc B0FD
+LIVE #  509  00:08:13?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 27AB
+LIVE #  510  00:08:14?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 7014
+LIVE #  511  00:08:15?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 03D9
+LIVE #  512  00:08:15?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc AA02
+LIVE #  513  00:08:16?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 00D8
+LIVE #  514  00:08:16?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc D419
+LIVE #  515  00:08:17?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc A7D4
+LIVE #  516  00:08:18?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc C5B3
+LIVE #  517  00:08:18?  BPM 130.5   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc CD6D
+LIVE #  518  00:08:19?  BPM 123.7   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc C2FA
+LIVE #  519  00:08:20?  BPM 152.8   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc 765E
+LIVE #  520  00:08:20?  BPM 168.8   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc 15F8
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #  521  00:08:21?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 35EB
+LIVE #  522  00:08:21?  BPM 176.5   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc B9FF
+LIVE #  523  00:08:22?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 36EA
+LIVE #  524  00:08:23?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 06B0
+LIVE #  525  00:08:23?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 91E6
+LIVE #  526  00:08:24?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc A7BE
+LIVE #  527  00:08:25?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc D473
+LIVE #  528  00:08:25?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc FA86
+LIVE #  529  00:08:26?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 505C
+LIVE #  530  00:08:26?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 9860
+LIVE #  531  00:08:27?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc EBAD
+LIVE #  532  00:08:28?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 89CA
+LIVE #  533  00:08:28?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 1E9C
+LIVE #  534  00:08:29?  BPM 115.4   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc 3CDB
+LIVE #  535  00:08:30?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 2F9E
+LIVE #  536  00:08:30?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 8645
+LIVE #  537  00:08:31?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc F588
+LIVE #  538  00:08:31?  BPM 115.6   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc 361C
+LIVE #  539  00:08:32?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 71A7
+LIVE #  540  00:08:33?  BPM 115.5   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc EDEB
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #  541  00:08:33?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 25F1
+LIVE #  542  00:08:34?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 13A9
+LIVE #  543  00:08:35?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 6064
+LIVE #  544  00:08:35?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc B4A5
+LIVE #  545  00:08:36?  BPM 115.6   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc FFFF
+LIVE #  546  00:08:36?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc B7A4
+LIVE #  547  00:08:37?  BPM 115.6   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc 77E4
+LIVE #  548  00:08:38?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 2120
+LIVE #  549  00:08:38?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc B676
+LIVE #  550  00:08:39?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 9AD1
+LIVE #  551  00:08:40?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 4C75
+LIVE #  552  00:08:40?  BPM 115.4   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc 1BDB
+LIVE #  553  00:08:41?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 9663
+LIVE #  554  00:08:41?  BPM 115.5   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc AE8F
+LIVE #  555  00:08:42?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc E878
+LIVE #  556  00:08:43?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc A538
+LIVE #  557  00:08:43?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 326E
+LIVE #  558  00:08:44?  BPM 115.5   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc 8D7B
+LIVE #  559  00:08:45?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc F0D5
+LIVE #  560  00:08:45?  BPM 115.4   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc F3E3
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #  561  00:08:46?  BPM 115.6   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc 9B22
+LIVE #  562  00:08:46?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 6175
+LIVE #  563  00:08:47?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 12B8
+LIVE #  564  00:08:48?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 0DC5
+LIVE #  565  00:08:48?  BPM 115.4   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc E442
+LIVE #  566  00:08:49?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc D7D3
+LIVE #  567  00:08:50?  BPM 115.4   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S15 crc 3FDA
+LIVE #  568  00:08:50?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc F87E
+LIVE #  569  00:08:51?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 8BB3
+LIVE #  570  00:08:52?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 7E03
+LIVE #  571  00:08:52?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc E955
+LIVE #  572  00:08:53?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc A415
+LIVE #  573  00:08:54?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc ACC0
+LIVE #  574  00:08:55?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 9C9A
+LIVE #  575  00:08:56?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 3640
+LIVE #  576  00:08:57?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 7B00
+LIVE #  577  00:08:58?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 27EA
+LIVE #  578  00:08:59?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc ED84
+LIVE #  579  00:09:00?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc CE94
+LIVE #  580  00:09:01?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 77C1
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #  581  00:09:02?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc DD1B
+LIVE #  582  00:09:03?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 905B
+LIVE #  583  00:09:04?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 988E
+LIVE #  584  00:09:05?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc A8D4
+LIVE #  585  00:09:06?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 020E
+LIVE #  586  00:09:07?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 4F4E
+LIVE #  587  00:09:08?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 13A4
+LIVE #  588  00:09:09?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc D9CA
+LIVE #  589  00:09:10?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc D892
+LIVE #  590  00:09:11?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc F435
+LIVE #  591  00:09:12?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 5EEF
+LIVE #  592  00:09:13?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 13AF
+LIVE #  593  00:09:14?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 1B7A
+LIVE #  594  00:09:15?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 2B20
+LIVE #  595  00:09:16?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 81FA
+LIVE #  596  00:09:17?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc CCBA
+LIVE #  597  00:09:18?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 9050
+LIVE #  598  00:09:19?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 5A3E
+LIVE #  599  00:09:20?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 1632
+LIVE #  600  00:09:21?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 9D30
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #  601  00:09:22?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 37EA
+LIVE #  602  00:09:23?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 7AAA
+LIVE #  603  00:09:24?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 727F
+LIVE #  604  00:09:25?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 4225
+LIVE #  605  00:09:26?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc E8FF
+LIVE #  606  00:09:27?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc A5BF
+LIVE #  607  00:09:28?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc F955
+LIVE #  608  00:09:29?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 333B
+LIVE #  609  00:09:30?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S15 crc 3263
+EVT STOPPED (button)
+EVT STARTED (button)
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #    1  00:09:39?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 241B
+LIVE #    2  00:09:40?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc CC32
+LIVE #    3  00:09:41?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc BFFF
+LIVE #    4  00:09:42?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 56B2
+LIVE #    5  00:09:43?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 257F
+LIVE #    6  00:09:44?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 1327
+LIVE #    7  00:09:45?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 60EA
+LIVE #    8  00:09:46?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 7393
+LIVE #    9  00:09:47?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 005E
+LIVE #   10  00:09:48?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 039F
+LIVE #   11  00:09:49?  BPM  73.1   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc 5049
+LIVE #   12  00:09:50?  BPM  71.0   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc D9A2
+LIVE #   13  00:09:51?  BPM  71.2   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc AA15
+LIVE #   14  00:09:52?  BPM  70.4   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc BE45
+LIVE #   15  00:09:53?  BPM  70.4   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc 3DB1
+LIVE #   16  00:09:54?  BPM  70.4   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc 3324
+LIVE #   17  00:09:55?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc E35F
+LIVE #   18  00:09:56?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc F026
+LIVE #   19  00:09:57?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 83EB
+LIVE #   20  00:09:58?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc DAF6
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #   21  00:09:59?  BPM  89.1   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc 7334
+LIVE #   22  00:10:00?  BPM  87.5   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc E1C8
+LIVE #   23  00:10:01?  BPM  88.5   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc 579C
+LIVE #   24  00:10:02?  BPM  88.3   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc 767F
+LIVE #   25  00:10:03?  BPM  79.1   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc F68D
+LIVE #   26  00:10:04?  BPM  77.8   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc F955
+LIVE #   27  00:10:05?  BPM  76.6   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc BE99
+LIVE #   28  00:10:06?  BPM  76.3   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc E55D
+LIVE #   29  00:10:07?  BPM  77.5   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc 53FE
+LIVE #   30  00:10:08?  BPM  80.1   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc 5DD5
+LIVE #   31  00:10:09?  BPM  80.4   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc DEB7
+LIVE #   32  00:10:10?  BPM  80.4   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc CC0B
+LIVE #   33  00:10:11?  BPM  76.0   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc C404
+LIVE #   34  00:10:12?  BPM  71.5   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc 6D8C
+LIVE #   35  00:10:13?  BPM  66.9   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc B25F
+LIVE #   36  00:10:14?  BPM  69.1   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc 7805
+LIVE #   37  00:10:15?  BPM  76.4   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc 1B31
+LIVE #   38  00:10:16?  BPM  82.1   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc 50CF
+LIVE #   39  00:10:17?  BPM  83.6   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc 165D
+LIVE #   40  00:10:18?  BPM  79.9   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc 1C6C
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #   41  00:10:19?  BPM  74.8   pNN50  32.0 %   OK                 | CMK-B2AE8559 S16 crc 06E3
+LIVE #   42  00:10:20?  BPM  74.8   pNN50  32.0 %   OK                 | CMK-B2AE8559 S16 crc E971
+LIVE #   43  00:10:21?  BPM  69.9   pNN50  32.0 %   OK                 | CMK-B2AE8559 S16 crc 7266
+LIVE #   44  00:10:22?  BPM  66.8   pNN50  32.0 %   OK                 | CMK-B2AE8559 S16 crc 59CC
+LIVE #   45  00:10:23?  BPM  67.5   pNN50  32.0 %   OK                 | CMK-B2AE8559 S16 crc DFEF
+LIVE #   46  00:10:24?  BPM  69.6   pNN50  39.1 %   OK                 | CMK-B2AE8559 S16 crc AF9C
+LIVE #   47  00:10:25?  BPM  75.9   pNN50  39.1 %   OK                 | CMK-B2AE8559 S16 crc 9543
+LIVE #   48  00:10:26?  BPM  78.3   pNN50  39.1 %   OK                 | CMK-B2AE8559 S16 crc 6DC7
+LIVE #   49  00:10:27?  BPM  77.5   pNN50  39.1 %   OK                 | CMK-B2AE8559 S16 crc 1ADA
+LIVE #   50  00:10:28?  BPM  75.6   pNN50  39.1 %   OK                 | CMK-B2AE8559 S16 crc 17CC
+LIVE #   51  00:10:29?  BPM  74.7   pNN50  34.5 %   OK                 | CMK-B2AE8559 S16 crc 29B5
+LIVE #   52  00:10:30?  BPM  67.5   pNN50  34.5 %   OK                 | CMK-B2AE8559 S16 crc 083A
+LIVE #   53  00:10:31?  BPM  67.2   pNN50  34.5 %   OK                 | CMK-B2AE8559 S16 crc 67CE
+LIVE #   54  00:10:32?  BPM  66.4   pNN50  34.5 %   OK                 | CMK-B2AE8559 S16 crc 657B
+LIVE #   55  00:10:33?  BPM  70.0   pNN50  34.5 %   OK                 | CMK-B2AE8559 S16 crc C921
+LIVE #   56  00:10:34?  BPM  72.9   pNN50  41.9 %   OK                 | CMK-B2AE8559 S16 crc A02C
+LIVE #   57  00:10:35?  BPM  78.8   pNN50  41.9 %   OK                 | CMK-B2AE8559 S16 crc 5F63
+LIVE #   58  00:10:36?  BPM  81.8   pNN50  41.9 %   OK                 | CMK-B2AE8559 S16 crc B3F7
+LIVE #   59  00:10:37?  BPM  82.8   pNN50  41.9 %   OK                 | CMK-B2AE8559 S16 crc 8827
+LIVE #   60  00:10:38?  BPM  74.0   pNN50  41.9 %   OK                 | CMK-B2AE8559 S16 crc FC5E
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #   61  00:10:39?  BPM  74.0   pNN50  50.0 %   OK                 | CMK-B2AE8559 S16 crc 64F5
+LIVE #   62  00:10:40?  BPM  74.0   pNN50  50.0 %   OK                 | CMK-B2AE8559 S16 crc 48A5
+LIVE #   63  00:10:41?  BPM  68.1   pNN50  50.0 %   OK                 | CMK-B2AE8559 S16 crc 0644
+LIVE #   64  00:10:42?  BPM  66.7   pNN50  50.0 %   OK                 | CMK-B2AE8559 S16 crc C207
+LIVE #   65  00:10:43?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 230F
+LIVE #   66  00:10:44?  BPM  66.7   pNN50  55.2 %   OK                 | CMK-B2AE8559 S16 crc 630C
+LIVE #   67  00:10:45?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 669A
+LIVE #   68  00:10:46?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 75E3
+LIVE #   69  00:10:47?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 062E
+LIVE #   70  00:10:48?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 05AE
+LIVE #   71  00:10:49?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 7663
+LIVE #   72  00:10:50?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 49B6
+LIVE #   73  00:10:51?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 3A7B
+LIVE #   74  00:10:52?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc D336
+LIVE #   75  00:10:53?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc A0FB
+LIVE #   76  00:10:54?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 96A3
+LIVE #   77  00:10:55?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc E56E
+LIVE #   78  00:10:56?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc F617
+LIVE #   79  00:10:57?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 85DA
+LIVE #   80  00:10:58?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 13A8
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #   81  00:10:59?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 6065
+LIVE #   82  00:11:00?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 7DF8
+LIVE #   83  00:11:01?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 0E35
+LIVE #   84  00:11:02?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc E778
+LIVE #   85  00:11:03?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 94B5
+LIVE #   86  00:11:04?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc A2ED
+LIVE #   87  00:11:05?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc D120
+LIVE #   88  00:11:06?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc C259
+LIVE #   89  00:11:07?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc B194
+LIVE #   90  00:11:08?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc B214
+LIVE #   91  00:11:09?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc C1D9
+LIVE #   92  00:11:10?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc FE0C
+LIVE #   93  00:11:11?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 8DC1
+LIVE #   94  00:11:12?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 648C
+LIVE #   95  00:11:13?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 1741
+LIVE #   96  00:11:14?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 2119
+LIVE #   97  00:11:15?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 52D4
+LIVE #   98  00:11:16?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 41AD
+LIVE #   99  00:11:17?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 3260
+LIVE #  100  00:11:18?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc B1FA
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #  101  00:11:19?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc C237
+LIVE #  102  00:11:20?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc B0B6
+LIVE #  103  00:11:21?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc C37B
+LIVE #  104  00:11:22?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 2A36
+LIVE #  105  00:11:23?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 59FB
+LIVE #  106  00:11:24?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 6FA3
+LIVE #  107  00:11:25?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 1C6E
+LIVE #  108  00:11:26?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 0F17
+LIVE #  109  00:11:27?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 7CDA
+LIVE #  110  00:11:28?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 7F5A
+LIVE #  111  00:11:29?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 0C97
+LIVE #  112  00:11:30?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 3342
+LIVE #  113  00:11:31?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 408F
+LIVE #  114  00:11:32?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc A9C2
+LIVE #  115  00:11:33?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc DA0F
+LIVE #  116  00:11:34?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc EC57
+LIVE #  117  00:11:35?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 9F9A
+LIVE #  118  00:11:36?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 8CE3
+LIVE #  119  00:11:37?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc FF2E
+LIVE #  120  00:11:38?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc A633
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #  121  00:11:39?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc D5FE
+LIVE #  122  00:11:40?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 3DD7
+LIVE #  123  00:11:41?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 4E1A
+LIVE #  124  00:11:42?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc A757
+LIVE #  125  00:11:43?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc D49A
+LIVE #  126  00:11:44?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc E2C2
+LIVE #  127  00:11:45?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 910F
+LIVE #  128  00:11:46?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 8276
+LIVE #  129  00:11:47?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc F1BB
+LIVE #  130  00:11:48?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc F23B
+LIVE #  131  00:11:49?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 81F6
+LIVE #  132  00:11:50?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc BE23
+LIVE #  133  00:11:51?  BPM  72.2   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc AFFE
+LIVE #  134  00:11:52?  BPM  73.2   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc BB4A
+LIVE #  135  00:11:53?  BPM  77.0   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc 1E31
+LIVE #  136  00:11:54?  BPM  78.3   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc 2576
+LIVE #  137  00:11:55?  BPM  79.0   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc 9343
+LIVE #  138  00:11:56?  BPM  79.8   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc 397E
+LIVE #  139  00:11:57?  BPM  76.0   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc 7E45
+LIVE #  140  00:11:58?  BPM  72.0   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc B32B
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #  141  00:11:59?  BPM  72.0   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc 30DF
+LIVE #  142  00:12:00?  BPM  72.0   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc F3C4
+LIVE #  143  00:12:01?  BPM  68.7   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc 83CC
+LIVE #  144  00:12:02?  BPM  71.9   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc 0EBC
+LIVE #  145  00:12:03?  BPM  76.8   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc F560
+LIVE #  146  00:12:04?  BPM  81.4   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc B4D2
+LIVE #  147  00:12:05?  BPM  81.4   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc 3726
+LIVE #  148  00:12:06?  BPM  81.4   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc 6C74
+LIVE #  149  00:12:07?  BPM  81.4   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc EF80
+LIVE #  150  00:12:08?  BPM  79.0   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc D40B
+LIVE #  151  00:12:09?  BPM  79.0   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc 57FF
+LIVE #  152  00:12:10?  BPM  79.0   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc 4543
+LIVE #  153  00:12:11?  BPM  78.7   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc 03D1
+LIVE #  154  00:12:12?  BPM  78.7   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc 22D6
+LIVE #  155  00:12:13?  BPM  80.1   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc DA89
+LIVE #  156  00:12:14?  BPM  79.9   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc 6B8F
+LIVE #  157  00:12:15?  BPM  80.5   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc A74F
+LIVE #  158  00:12:16?  BPM  80.4   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc 0C2C
+LIVE #  159  00:12:17?  BPM  77.7   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc C145
+LIVE #  160  00:12:18?  BPM  78.1   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc 22DD
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #  161  00:12:19?  BPM  84.3   pNN50  30.4 %   OK                 | CMK-B2AE8559 S16 crc 7314
+LIVE #  162  00:12:20?  BPM  84.6   pNN50  30.4 %   OK                 | CMK-B2AE8559 S16 crc 0A86
+LIVE #  163  00:12:21?  BPM  84.6   pNN50  30.4 %   OK                 | CMK-B2AE8559 S16 crc 5F6D
+LIVE #  164  00:12:22?  BPM  84.6   pNN50  30.4 %   OK                 | CMK-B2AE8559 S16 crc 6C2E
+LIVE #  165  00:12:23?  BPM  81.8   pNN50  30.4 %   OK                 | CMK-B2AE8559 S16 crc FFB6
+LIVE #  166  00:12:24?  BPM  77.3   pNN50  38.1 %   OK                 | CMK-B2AE8559 S16 crc 1F70
+LIVE #  167  00:12:25?  BPM  73.0   pNN50  38.1 %   OK                 | CMK-B2AE8559 S16 crc 5F20
+LIVE #  168  00:12:26?  BPM  73.0   pNN50  38.1 %   OK                 | CMK-B2AE8559 S16 crc E6BE
+LIVE #  169  00:12:27?  BPM  73.0   pNN50  38.1 %   OK                 | CMK-B2AE8559 S16 crc B355
+LIVE #  170  00:12:28?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 49FC
+LIVE #  171  00:12:29?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 3A31
+LIVE #  172  00:12:30?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 05E4
+LIVE #  173  00:12:31?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 7629
+LIVE #  174  00:12:32?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 9F64
+LIVE #  175  00:12:33?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc ECA9
+LIVE #  176  00:12:34?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc DAF1
+LIVE #  177  00:12:35?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc A93C
+LIVE #  178  00:12:36?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc BA45
+LIVE #  179  00:12:37?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc C988
+LIVE #  180  00:12:38?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 5FFA
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #  181  00:12:39?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 2C37
+LIVE #  182  00:12:40?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc C41E
+LIVE #  183  00:12:41?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc B7D3
+LIVE #  184  00:12:42?  BPM  72.4   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc 6CC0
+LIVE #  185  00:12:43?  BPM  72.4   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc EF34
+LIVE #  186  00:12:44?  BPM  71.8   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc BEBC
+LIVE #  187  00:12:45?  BPM  71.6   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc CCC3
+LIVE #  188  00:12:46?  BPM  70.2   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc 5285
+LIVE #  189  00:12:47?  BPM  72.1   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc BA65
+LIVE #  190  00:12:48?  BPM  71.0   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc A4E2
+LIVE #  191  00:12:49?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 783F
+LIVE #  192  00:12:50?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 47EA
+LIVE #  193  00:12:51?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 3427
+LIVE #  194  00:12:52?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc DD6A
+LIVE #  195  00:12:53?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc AEA7
+LIVE #  196  00:12:54?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 98FF
+LIVE #  197  00:12:55?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc EB32
+LIVE #  198  00:12:56?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc F84B
+LIVE #  199  00:12:57?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 8B86
+LIVE #  200  00:12:58?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 2FA3
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #  201  00:12:59?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 5C6E
+LIVE #  202  00:13:00?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 41F3
+LIVE #  203  00:13:01?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 323E
+LIVE #  204  00:13:02?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc DB73
+LIVE #  205  00:13:03?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc A8BE
+LIVE #  206  00:13:04?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 9EE6
+LIVE #  207  00:13:05?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc ED2B
+LIVE #  208  00:13:06?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc FE52
+LIVE #  209  00:13:07?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 8D9F
+LIVE #  210  00:13:08?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 8E1F
+LIVE #  211  00:13:09?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc FDD2
+LIVE #  212  00:13:10?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc C207
+LIVE #  213  00:13:11?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc B1CA
+LIVE #  214  00:13:12?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 5887
+LIVE #  215  00:13:13?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 2B4A
+LIVE #  216  00:13:14?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 1D12
+LIVE #  217  00:13:15?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 6EDF
+LIVE #  218  00:13:16?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 7DA6
+LIVE #  219  00:13:17?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 0E6B
+LIVE #  220  00:13:18?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 5776
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #  221  00:13:19?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 24BB
+LIVE #  222  00:13:20?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 563A
+LIVE #  223  00:13:21?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 25F7
+LIVE #  224  00:13:22?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc CCBA
+LIVE #  225  00:13:23?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc BF77
+LIVE #  226  00:13:24?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 892F
+LIVE #  227  00:13:25?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc FAE2
+LIVE #  228  00:13:26?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc E99B
+LIVE #  229  00:13:27?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 9A56
+LIVE #  230  00:13:28?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 99D6
+LIVE #  231  00:13:29?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc EA1B
+LIVE #  232  00:13:30?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc D5CE
+LIVE #  233  00:13:31?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc A603
+LIVE #  234  00:13:32?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 4F4E
+LIVE #  235  00:13:33?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 3C83
+LIVE #  236  00:13:34?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 0ADB
+LIVE #  237  00:13:35?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 7916
+LIVE #  238  00:13:36?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 6A6F
+LIVE #  239  00:13:37?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 19A2
+LIVE #  240  00:13:38?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc F585
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #  241  00:13:39?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 8648
+LIVE #  242  00:13:40?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 6E61
+LIVE #  243  00:13:41?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 1DAC
+LIVE #  244  00:13:42?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc F4E1
+LIVE #  245  00:13:43?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 872C
+LIVE #  246  00:13:44?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc B174
+LIVE #  247  00:13:45?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc C2B9
+LIVE #  248  00:13:46?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc D1C0
+LIVE #  249  00:13:47?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc A20D
+LIVE #  250  00:13:48?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc A18D
+LIVE #  251  00:13:49?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc D240
+LIVE #  252  00:13:50?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc ED95
+LIVE #  253  00:13:51?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 9E58
+LIVE #  254  00:13:52?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 7715
+LIVE #  255  00:13:53?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 04D8
+LIVE #  256  00:13:54?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 3280
+LIVE #  257  00:13:55?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 414D
+LIVE #  258  00:13:56?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 5234
+LIVE #  259  00:13:57?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 21F9
+LIVE #  260  00:13:58?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 78E4
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #  261  00:13:59?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 0B29
+LIVE #  262  00:14:00?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc B497
+LIVE #  263  00:14:01?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc C75A
+LIVE #  264  00:14:02?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 2E17
+LIVE #  265  00:14:03?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 5DDA
+LIVE #  266  00:14:04?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 6B82
+LIVE #  267  00:14:05?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 184F
+LIVE #  268  00:14:06?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 0B36
+LIVE #  269  00:14:07?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 78FB
+LIVE #  270  00:14:08?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 7B7B
+LIVE #  271  00:14:09?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 08B6
+LIVE #  272  00:14:10?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 3763
+LIVE #  273  00:14:11?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 44AE
+LIVE #  274  00:14:12?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc ADE3
+LIVE #  275  00:14:13?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc DE2E
+LIVE #  276  00:14:14?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc E876
+LIVE #  277  00:14:15?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 9BBB
+LIVE #  278  00:14:16?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 88C2
+LIVE #  279  00:14:17?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc FB0F
+LIVE #  280  00:14:18?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 6D7D
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #  281  00:14:19?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 1EB0
+LIVE #  282  00:14:20?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 6C31
+LIVE #  283  00:14:21?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 1FFC
+LIVE #  284  00:14:22?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc F6B1
+LIVE #  285  00:14:23?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 857C
+LIVE #  286  00:14:24?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc B324
+LIVE #  287  00:14:25?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc C0E9
+LIVE #  288  00:14:26?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc D390
+LIVE #  289  00:14:27?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc A05D
+LIVE #  290  00:14:28?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc A3DD
+LIVE #  291  00:14:29?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc D010
+LIVE #  292  00:14:30?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc EFC5
+LIVE #  293  00:14:31?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 9C08
+LIVE #  294  00:14:32?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 7545
+LIVE #  295  00:14:33?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 0688
+LIVE #  296  00:14:34?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 30D0
+LIVE #  297  00:14:35?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 431D
+LIVE #  298  00:14:36?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 5064
+LIVE #  299  00:14:37?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 23A9
+LIVE #  300  00:14:38?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc E133
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #  301  00:14:39?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 92FE
+LIVE #  302  00:14:40?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 7AD7
+LIVE #  303  00:14:41?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 091A
+LIVE #  304  00:14:42?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc E057
+LIVE #  305  00:14:43?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 939A
+LIVE #  306  00:14:44?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc A5C2
+LIVE #  307  00:14:45?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc D60F
+LIVE #  308  00:14:46?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc C576
+LIVE #  309  00:14:47?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc B6BB
+LIVE #  310  00:14:48?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc B53B
+LIVE #  311  00:14:49?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc C6F6
+LIVE #  312  00:14:50?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc F923
+LIVE #  313  00:14:51?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 8AEE
+LIVE #  314  00:14:52?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 63A3
+LIVE #  315  00:14:53?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 106E
+LIVE #  316  00:14:54?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 2636
+LIVE #  317  00:14:55?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 55FB
+LIVE #  318  00:14:56?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 4682
+LIVE #  319  00:14:57?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 354F
+LIVE #  320  00:14:58?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 6C52
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #  321  00:14:59?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 1F9F
+LIVE #  322  00:15:00?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 0202
+LIVE #  323  00:15:01?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 71CF
+LIVE #  324  00:15:02?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 9882
+LIVE #  325  00:15:03?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc EB4F
+LIVE #  326  00:15:04?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc DD17
+LIVE #  327  00:15:05?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc AEDA
+LIVE #  328  00:15:06?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc BDA3
+LIVE #  329  00:15:07?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc CE6E
+LIVE #  330  00:15:08?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc CDEE
+LIVE #  331  00:15:09?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc BE23
+LIVE #  332  00:15:10?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 81F6
+LIVE #  333  00:15:11?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc F23B
+LIVE #  334  00:15:12?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 1B76
+LIVE #  335  00:15:13?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 68BB
+LIVE #  336  00:15:14?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 5EE3
+LIVE #  337  00:15:15?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 2D2E
+LIVE #  338  00:15:16?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 3E57
+LIVE #  339  00:15:17?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 4D9A
+LIVE #  340  00:15:18?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc A1BD
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #  341  00:15:19?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc D270
+LIVE #  342  00:15:20?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc A0F1
+LIVE #  343  00:15:21?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc D33C
+LIVE #  344  00:15:22?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 3A71
+LIVE #  345  00:15:23?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 49BC
+LIVE #  346  00:15:24?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 7FE4
+LIVE #  347  00:15:25?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 0C29
+LIVE #  348  00:15:26?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 1F50
+LIVE #  349  00:15:27?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 6C9D
+LIVE #  350  00:15:28?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 6F1D
+LIVE #  351  00:15:29?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 1CD0
+LIVE #  352  00:15:30?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 2305
+LIVE #  353  00:15:31?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 50C8
+LIVE #  354  00:15:32?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc B985
+LIVE #  355  00:15:33?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc CA48
+LIVE #  356  00:15:34?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc FC10
+LIVE #  357  00:15:35?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 8FDD
+LIVE #  358  00:15:36?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 9CA4
+LIVE #  359  00:15:37?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc EF69
+LIVE #  360  00:15:38?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc B674
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #  361  00:15:39?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc C5B9
+LIVE #  362  00:15:40?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 2D90
+LIVE #  363  00:15:41?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 5E5D
+LIVE #  364  00:15:42?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc B710
+LIVE #  365  00:15:43?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc C4DD
+LIVE #  366  00:15:44?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc F285
+LIVE #  367  00:15:45?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 8148
+LIVE #  368  00:15:46?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 9231
+LIVE #  369  00:15:47?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc E1FC
+LIVE #  370  00:15:48?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc E27C
+LIVE #  371  00:15:49?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 91B1
+LIVE #  372  00:15:50?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc AE64
+LIVE #  373  00:15:51?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc DDA9
+LIVE #  374  00:15:52?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 34E4
+LIVE #  375  00:15:53?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 4729
+LIVE #  376  00:15:54?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 7171
+LIVE #  377  00:15:55?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 02BC
+LIVE #  378  00:15:56?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 11C5
+LIVE #  379  00:15:57?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 6208
+LIVE #  380  00:15:58?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc F47A
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #  381  00:15:59?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 87B7
+LIVE #  382  00:16:00?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc FBCB
+LIVE #  383  00:16:01?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 8806
+LIVE #  384  00:16:02?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 614B
+LIVE #  385  00:16:03?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 1286
+LIVE #  386  00:16:04?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 24DE
+LIVE #  387  00:16:05?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 5713
+LIVE #  388  00:16:06?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 446A
+LIVE #  389  00:16:07?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 37A7
+LIVE #  390  00:16:08?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 3427
+LIVE #  391  00:16:09?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 47EA
+LIVE #  392  00:16:10?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 783F
+LIVE #  393  00:16:11?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 0BF2
+LIVE #  394  00:16:12?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc E2BF
+LIVE #  395  00:16:13?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 9172
+LIVE #  396  00:16:14?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc A72A
+LIVE #  397  00:16:15?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc D4E7
+LIVE #  398  00:16:16?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc C79E
+LIVE #  399  00:16:17?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc B453
+LIVE #  400  00:16:18?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc DD08
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #  401  00:16:19?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc AEC5
+LIVE #  402  00:16:20?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc DC44
+LIVE #  403  00:16:21?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc AF89
+LIVE #  404  00:16:22?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 46C4
+LIVE #  405  00:16:23?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 3509
+LIVE #  406  00:16:24?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 0351
+LIVE #  407  00:16:25?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 709C
+LIVE #  408  00:16:26?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 63E5
+LIVE #  409  00:16:27?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 1028
+LIVE #  410  00:16:28?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 13A8
+LIVE #  411  00:16:29?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 6065
+LIVE #  412  00:16:30?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 5FB0
+LIVE #  413  00:16:31?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 2C7D
+LIVE #  414  00:16:32?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc C530
+LIVE #  415  00:16:33?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc B6FD
+LIVE #  416  00:16:34?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 80A5
+LIVE #  417  00:16:35?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc F368
+LIVE #  418  00:16:36?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc E011
+LIVE #  419  00:16:37?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 93DC
+LIVE #  420  00:16:38?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc CAC1
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #  421  00:16:39?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc B90C
+LIVE #  422  00:16:40?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 5125
+LIVE #  423  00:16:41?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 22E8
+LIVE #  424  00:16:42?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc CBA5
+LIVE #  425  00:16:43?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc B868
+LIVE #  426  00:16:44?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 8E30
+LIVE #  427  00:16:45?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc FDFD
+LIVE #  428  00:16:46?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc EE84
+LIVE #  429  00:16:47?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 9D49
+LIVE #  430  00:16:48?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 9EC9
+LIVE #  431  00:16:49?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc ED04
+LIVE #  432  00:16:50?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc D2D1
+LIVE #  433  00:16:51?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc A11C
+LIVE #  434  00:16:52?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 4851
+LIVE #  435  00:16:53?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 3B9C
+LIVE #  436  00:16:54?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 0DC4
+LIVE #  437  00:16:55?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 7E09
+LIVE #  438  00:16:56?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 6D70
+LIVE #  439  00:16:57?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 1EBD
+LIVE #  440  00:16:58?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc F29A
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #  441  00:16:59?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 8157
+LIVE #  442  00:17:00?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 9CCA
+LIVE #  443  00:17:01?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc EF07
+LIVE #  444  00:17:02?  BPM  71.5   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc CDD9
+LIVE #  445  00:17:03?  BPM  72.5   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc 10F8
+LIVE #  446  00:17:04?  BPM  75.8   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc 678D
+LIVE #  447  00:17:05?  BPM  76.6   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc 4B27
+LIVE #  448  00:17:06?  BPM  75.5   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc 4ED2
+LIVE #  449  00:17:07?  BPM  72.4   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc B50E
+LIVE #  450  00:17:08?  BPM  65.7   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc 58F0
+EVT ALARM BPM_LOW 66.2 BPM
+LIVE #  451  00:17:09?  BPM  66.2   pNN50  --.- %   ALARM BPM_LOW      | CMK-B2AE8559 S16 crc 2F71
+LIVE #  452  00:17:10?  BPM  68.4   pNN50  --.- %   ALARM BPM_LOW      | CMK-B2AE8559 S16 crc D344
+LIVE #  453  00:17:11?  BPM  68.4   pNN50  --.- %   ALARM BPM_LOW      | CMK-B2AE8559 S16 crc 6E4B
+LIVE #  454  00:17:12?  BPM  --.-   pNN50  --.- %   ALARM BPM_LOW      | CMK-B2AE8559 S16 crc 8628
+EVT ALARM_ACK silenced until back in range
+LIVE #  455  00:17:13?  BPM  --.-   pNN50  --.- %   silenced BPM_LOW   | CMK-B2AE8559 S16 crc BF31
+LIVE #  456  00:17:14?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc C02B
+LIVE #  457  00:17:15?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc B3E6
+LIVE #  458  00:17:16?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc A09F
+LIVE #  459  00:17:17?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc D352
+LIVE #  460  00:17:18?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 8A4F
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #  461  00:17:19?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc F982
+LIVE #  462  00:17:20?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 8B03
+LIVE #  463  00:17:21?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc F8CE
+LIVE #  464  00:17:22?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 1183
+LIVE #  465  00:17:23?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 624E
+LIVE #  466  00:17:24?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 5416
+LIVE #  467  00:17:25?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 27DB
+LIVE #  468  00:17:26?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 34A2
+LIVE #  469  00:17:27?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 476F
+LIVE #  470  00:17:28?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 44EF
+LIVE #  471  00:17:29?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 3722
+LIVE #  472  00:17:30?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 08F7
+LIVE #  473  00:17:31?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 7B3A
+LIVE #  474  00:17:32?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 9277
+LIVE #  475  00:17:33?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc E1BA
+LIVE #  476  00:17:34?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc D7E2
+LIVE #  477  00:17:35?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc A42F
+LIVE #  478  00:17:36?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc B756
+LIVE #  479  00:17:37?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc C49B
+LIVE #  480  00:17:38?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 52E9
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #  481  00:17:39?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 2124
+LIVE #  482  00:17:40?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc C90D
+LIVE #  483  00:17:41?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc BAC0
+LIVE #  484  00:17:42?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 538D
+LIVE #  485  00:17:43?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 2040
+LIVE #  486  00:17:44?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 1618
+LIVE #  487  00:17:45?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 65D5
+LIVE #  488  00:17:46?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 76AC
+LIVE #  489  00:17:47?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 0561
+LIVE #  490  00:17:48?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 06E1
+LIVE #  491  00:17:49?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 752C
+LIVE #  492  00:17:50?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 4AF9
+LIVE #  493  00:17:51?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 3934
+LIVE #  494  00:17:52?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc D079
+LIVE #  495  00:17:53?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc A3B4
+LIVE #  496  00:17:54?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 95EC
+LIVE #  497  00:17:55?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc E621
+LIVE #  498  00:17:56?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc F558
+LIVE #  499  00:17:57?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 8695
+LIVE #  500  00:17:58?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 440F
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #  501  00:17:59?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 37C2
+LIVE #  502  00:18:00?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 1FD9
+LIVE #  503  00:18:01?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 6C14
+LIVE #  504  00:18:02?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 8559
+LIVE #  505  00:18:03?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc F694
+LIVE #  506  00:18:04?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc C0CC
+LIVE #  507  00:18:05?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc B301
+LIVE #  508  00:18:06?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc A078
+LIVE #  509  00:18:07?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc D3B5
+LIVE #  510  00:18:08?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc D035
+LIVE #  511  00:18:09?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc A3F8
+LIVE #  512  00:18:10?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 9C2D
+LIVE #  513  00:18:11?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc EFE0
+LIVE #  514  00:18:12?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 06AD
+LIVE #  515  00:18:13?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 7560
+LIVE #  516  00:18:14?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 4338
+LIVE #  517  00:18:15?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 30F5
+LIVE #  518  00:18:16?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 238C
+LIVE #  519  00:18:17?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 5041
+LIVE #  520  00:18:18?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 095C
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #  521  00:18:19?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 7A91
+LIVE #  522  00:18:20?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 0810
+LIVE #  523  00:18:21?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 7BDD
+LIVE #  524  00:18:22?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 9290
+LIVE #  525  00:18:23?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc E15D
+LIVE #  526  00:18:24?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc D705
+LIVE #  527  00:18:25?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc A4C8
+LIVE #  528  00:18:26?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc B7B1
+LIVE #  529  00:18:27?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc C47C
+LIVE #  530  00:18:28?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc C7FC
+LIVE #  531  00:18:29?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc B431
+LIVE #  532  00:18:30?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 8BE4
+LIVE #  533  00:18:31?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc F829
+LIVE #  534  00:18:32?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 1164
+LIVE #  535  00:18:33?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 62A9
+LIVE #  536  00:18:34?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 54F1
+LIVE #  537  00:18:35?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 273C
+LIVE #  538  00:18:36?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 3445
+LIVE #  539  00:18:37?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 4788
+LIVE #  540  00:18:38?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc ABAF
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #  541  00:18:39?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc D862
+LIVE #  542  00:18:40?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 304B
+LIVE #  543  00:18:41?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 4386
+LIVE #  544  00:18:42?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc AACB
+LIVE #  545  00:18:43?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc D906
+LIVE #  546  00:18:44?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc EF5E
+LIVE #  547  00:18:45?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 9C93
+LIVE #  548  00:18:46?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 8FEA
+LIVE #  549  00:18:47?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc FC27
+LIVE #  550  00:18:48?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc FFA7
+LIVE #  551  00:18:49?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 8C6A
+LIVE #  552  00:18:50?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc B3BF
+LIVE #  553  00:18:51?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc C072
+LIVE #  554  00:18:52?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 293F
+LIVE #  555  00:18:53?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 5AF2
+LIVE #  556  00:18:54?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 6CAA
+LIVE #  557  00:18:55?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 1F67
+LIVE #  558  00:18:56?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 0C1E
+LIVE #  559  00:18:57?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 7FD3
+LIVE #  560  00:18:58?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 26CE
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #  561  00:18:59?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 5503
+LIVE #  562  00:19:00?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 489E
+LIVE #  563  00:19:01?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 3B53
+LIVE #  564  00:19:02?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc D21E
+LIVE #  565  00:19:03?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc A1D3
+LIVE #  566  00:19:04?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 978B
+LIVE #  567  00:19:05?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc E446
+LIVE #  568  00:19:06?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc F73F
+LIVE #  569  00:19:07?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 84F2
+LIVE #  570  00:19:08?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 8772
+LIVE #  571  00:19:09?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc F4BF
+LIVE #  572  00:19:10?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc CB6A
+LIVE #  573  00:19:11?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc B8A7
+LIVE #  574  00:19:12?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 51EA
+LIVE #  575  00:19:13?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 2227
+LIVE #  576  00:19:14?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 147F
+LIVE #  577  00:19:15?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 67B2
+LIVE #  578  00:19:16?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 74CB
+LIVE #  579  00:19:17?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 0706
+LIVE #  580  00:19:18?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 9174
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #  581  00:19:19?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc E2B9
+LIVE #  582  00:19:20?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 9038
+LIVE #  583  00:19:21?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc E3F5
+LIVE #  584  00:19:22?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 0AB8
+LIVE #  585  00:19:23?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 7975
+LIVE #  586  00:19:24?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 4F2D
+LIVE #  587  00:19:25?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 3CE0
+LIVE #  588  00:19:26?  BPM  70.8   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc 6FD8
+LIVE #  589  00:19:27?  BPM  70.8   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc EC2C
+LIVE #  590  00:19:28?  BPM  70.9   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc AC7E
+LIVE #  591  00:19:29?  BPM  70.9   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc 2F8A
+LIVE #  592  00:19:30?  BPM  70.9   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc 3D36
+LIVE #  593  00:19:31?  BPM  74.0   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc 6950
+LIVE #  594  00:19:32?  BPM  71.3   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc AB5A
+LIVE #  595  00:19:33?  BPM  70.8   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc EC00
+LIVE #  596  00:19:34?  BPM  69.1   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc BE37
+LIVE #  597  00:19:35?  BPM  67.1   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc 3DD0
+LIVE #  598  00:19:36?  BPM  68.5   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc A385
+LIVE #  599  00:19:37?  BPM  68.4   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc D040
+LIVE #  600  00:19:38?  BPM  72.7   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc 0375
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #  601  00:19:39?  BPM  72.7   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc 8081
+LIVE #  602  00:19:40?  BPM  72.7   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc D5A7
+LIVE #  603  00:19:41?  BPM  76.8   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc 8125
+LIVE #  604  00:19:42?  BPM  77.4   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc 9459
+LIVE #  605  00:19:43?  BPM  76.2   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc 22FA
+LIVE #  606  00:19:44?  BPM  76.7   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc 2CF9
+LIVE #  607  00:19:45?  BPM  77.5   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc 6AFD
+LIVE #  608  00:19:46?  BPM  79.1   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc C11B
+LIVE #  609  00:19:47?  BPM  78.4   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc 77CA
+LIVE #  610  00:19:48?  BPM  77.2   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc F2ED
+LIVE #  611  00:19:49?  BPM  76.8   pNN50  22.7 %   OK                 | CMK-B2AE8559 S16 crc 7747
+LIVE #  612  00:19:50?  BPM  78.1   pNN50  22.7 %   OK                 | CMK-B2AE8559 S16 crc A415
+LIVE #  613  00:19:51?  BPM  78.7   pNN50  22.7 %   OK                 | CMK-B2AE8559 S16 crc 15FE
+LIVE #  614  00:19:52?  BPM  77.8   pNN50  22.7 %   OK                 | CMK-B2AE8559 S16 crc 4A6A
+LIVE #  615  00:19:53?  BPM  76.8   pNN50  22.7 %   OK                 | CMK-B2AE8559 S16 crc CA77
+LIVE #  616  00:19:54?  BPM  76.9   pNN50  17.9 %   OK                 | CMK-B2AE8559 S16 crc 15D1
+LIVE #  617  00:19:55?  BPM  78.3   pNN50  17.9 %   OK                 | CMK-B2AE8559 S16 crc 6F1B
+LIVE #  618  00:19:56?  BPM  79.1   pNN50  17.9 %   OK                 | CMK-B2AE8559 S16 crc AF6C
+LIVE #  619  00:19:57?  BPM  78.2   pNN50  17.9 %   OK                 | CMK-B2AE8559 S16 crc 5D71
+LIVE #  620  00:19:58?  BPM  75.9   pNN50  17.9 %   OK                 | CMK-B2AE8559 S16 crc B5CF
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #  621  00:19:59?  BPM  73.4   pNN50  25.0 %   OK                 | CMK-B2AE8559 S16 crc 3756
+LIVE #  622  00:20:00?  BPM  74.7   pNN50  25.0 %   OK                 | CMK-B2AE8559 S16 crc C7EA
+LIVE #  623  00:20:01?  BPM  75.3   pNN50  25.0 %   OK                 | CMK-B2AE8559 S16 crc 0FE8
+LIVE #  624  00:20:02?  BPM  77.3   pNN50  25.0 %   OK                 | CMK-B2AE8559 S16 crc 8766
+LIVE #  625  00:20:03?  BPM  76.0   pNN50  25.0 %   OK                 | CMK-B2AE8559 S16 crc 757B
+LIVE #  626  00:20:04?  BPM  75.2   pNN50  20.0 %   OK                 | CMK-B2AE8559 S16 crc 4555
+LIVE #  627  00:20:05?  BPM  75.1   pNN50  20.0 %   OK                 | CMK-B2AE8559 S16 crc 62BE
+LIVE #  628  00:20:06?  BPM  75.8   pNN50  20.0 %   OK                 | CMK-B2AE8559 S16 crc 9501
+LIVE #  629  00:20:07?  BPM  77.9   pNN50  20.0 %   OK                 | CMK-B2AE8559 S16 crc A538
+LIVE #  630  00:20:08?  BPM  77.5   pNN50  20.0 %   OK                 | CMK-B2AE8559 S16 crc B9C2
+LIVE #  631  00:20:09?  BPM  79.0   pNN50  22.9 %   OK                 | CMK-B2AE8559 S16 crc 8736
+LIVE #  632  00:20:10?  BPM  77.8   pNN50  22.9 %   OK                 | CMK-B2AE8559 S16 crc 8A7B
+LIVE #  633  00:20:11?  BPM  77.8   pNN50  22.9 %   OK                 | CMK-B2AE8559 S16 crc DF90
+LIVE #  634  00:20:12?  BPM  77.8   pNN50  22.9 %   OK                 | CMK-B2AE8559 S16 crc ECD3
+LIVE #  635  00:20:13?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 3EFC
+LIVE #  636  00:20:14?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 08A4
+LIVE #  637  00:20:15?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 7B69
+LIVE #  638  00:20:16?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 6810
+LIVE #  639  00:20:17?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 1BDD
+LIVE #  640  00:20:18?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc F7FA
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #  641  00:20:19?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 8437
+LIVE #  642  00:20:20?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc F6B6
+LIVE #  643  00:20:21?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 857B
+LIVE #  644  00:20:22?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 6C36
+LIVE #  645  00:20:23?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 1FFB
+LIVE #  646  00:20:24?  BPM  71.9   pNN50  50.0 %   OK                 | CMK-B2AE8559 S16 crc 1C27
+LIVE #  647  00:20:25?  BPM  71.6   pNN50  50.0 %   OK                 | CMK-B2AE8559 S16 crc E3ED
+LIVE #  648  00:20:26?  BPM  71.7   pNN50  50.0 %   OK                 | CMK-B2AE8559 S16 crc 846C
+LIVE #  649  00:20:27?  BPM  71.7   pNN50  50.0 %   OK                 | CMK-B2AE8559 S16 crc D187
+LIVE #  650  00:20:28?  BPM  71.7   pNN50  50.0 %   OK                 | CMK-B2AE8559 S16 crc 155C
+LIVE #  651  00:20:29?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 4A97
+LIVE #  652  00:20:30?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 7542
+LIVE #  653  00:20:31?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 068F
+LIVE #  654  00:20:32?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc EFC2
+LIVE #  655  00:20:33?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 9C0F
+LIVE #  656  00:20:34?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc AA57
+LIVE #  657  00:20:35?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc D99A
+LIVE #  658  00:20:36?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc CAE3
+LIVE #  659  00:20:37?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc B92E
+LIVE #  660  00:20:38?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc E033
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #  661  00:20:39?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 93FE
+LIVE #  662  00:20:40?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 7BD7
+LIVE #  663  00:20:41?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 081A
+LIVE #  664  00:20:42?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc E157
+LIVE #  665  00:20:43?  BPM  78.9   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc 5726
+LIVE #  666  00:20:44?  BPM  78.6   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc 5809
+LIVE #  667  00:20:45?  BPM  78.2   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc 2B5A
+LIVE #  668  00:20:46?  BPM  77.0   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc B5EB
+LIVE #  669  00:20:47?  BPM  77.0   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S16 crc 361F
+LIVE #  670  00:20:48?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc B43B
+LIVE #  671  00:20:49?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc C7F6
+LIVE #  672  00:20:50?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc F823
+LIVE #  673  00:20:51?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 8BEE
+LIVE #  674  00:20:52?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 62A3
+LIVE #  675  00:20:53?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 116E
+LIVE #  676  00:20:54?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 2736
+LIVE #  677  00:20:55?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 54FB
+LIVE #  678  00:20:56?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 4782
+LIVE #  679  00:20:57?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 344F
+LIVE #  680  00:20:58?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc A23D
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #  681  00:20:59?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc D1F0
+LIVE #  682  00:21:00?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc CC6D
+LIVE #  683  00:21:01?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc BFA0
+LIVE #  684  00:21:02?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 56ED
+LIVE #  685  00:21:03?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 2520
+LIVE #  686  00:21:04?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 1378
+LIVE #  687  00:21:05?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 60B5
+LIVE #  688  00:21:06?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 73CC
+LIVE #  689  00:21:07?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 0001
+LIVE #  690  00:21:08?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 0381
+LIVE #  691  00:21:09?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 704C
+LIVE #  692  00:21:10?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 4F99
+LIVE #  693  00:21:11?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 3C54
+LIVE #  694  00:21:12?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc D519
+LIVE #  695  00:21:13?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc A6D4
+LIVE #  696  00:21:14?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 908C
+LIVE #  697  00:21:15?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc E341
+LIVE #  698  00:21:16?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc F038
+LIVE #  699  00:21:17?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 83F5
+LIVE #  700  00:21:18?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 416F
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #  701  00:21:19?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 32A2
+LIVE #  702  00:21:20?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 4023
+LIVE #  703  00:21:21?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc 33EE
+LIVE #  704  00:21:22?  BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S16 crc DAA3

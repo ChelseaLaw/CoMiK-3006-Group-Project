@@ -1,0 +1,935 @@
+OK logged in, live data on
+OK time=2026-11-30T02:19:00 clock_ok=1
+OK INTERVAL saved
+OK FORMAT saved
+OK FORMAT saved
+OK device=CMK-B2AE8559 firmware=1.1 state=STOPPED logged_in=yes
+   time=2026-11-30T02:24:22 clock_ok=1 sd=OK session=0 stored=0 seq=0 lost_samples=0
+   READY sd=OK clock=SET settings=loaded store=BOTH output=TEXT
+OK settings:
+  INTERVAL=5
+  COUNT=0
+  FORMAT=BOTH
+  OUTPUT=TEXT
+  BPMLO=70
+  BPMHI=130
+  UNC=3
+  PNNLO=5.0
+  PNNUNC=0.0
+  PNNGATE=100
+  ADCOFS=0
+  ADCGAIN=2048
+  VCC=3300
+ERR wrong PIN
+ERR wrong PIN
+ERR wrong PIN, port locked for 30 s
+ERR wrong PIN
+ERR wrong PIN
+ERR wrong PIN, port locked for 30 s
+ERR locked, try again in 27 s
+ERR locked, try again in 19 s
+OK logged in, live data on
+OK INTERVAL saved
+OK started, session 8, files S0008.CSV and S0008.JSN
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #    1  02:29:23   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S8 crc 7C9F
+LIVE #    2  02:29:24   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S8 crc 2122
+LIVE #    3  02:29:25   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S8 crc 4A8C
+LIVE #    4  02:29:26   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S8 crc A9A8
+LIVE #    5  02:29:27   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S8 crc C206
+LIVE #    6  02:29:28   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S8 crc 4D04
+LIVE #    7  02:29:29   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S8 crc 26AA
+LIVE #    8  02:29:30   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S8 crc B4B1
+LIVE #    9  02:29:31   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S8 crc DF1F
+LIVE #   10  02:29:32   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S8 crc 03E0
+LIVE #   11  02:29:33   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S8 crc 684E
+LIVE #   12  02:29:34   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S8 crc 35F3
+LIVE #   13  02:29:35   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S8 crc 5E5D
+LIVE #   14  02:29:36   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S8 crc BD79
+LIVE #   15  02:29:37   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S8 crc D6D7
+LIVE #   16  02:29:38   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S8 crc 59D5
+LIVE #   17  02:29:39   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S8 crc 327B
+LIVE #   18  02:29:40   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S8 crc DB78
+LIVE #   19  02:29:41   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S8 crc B0D6
+LIVE #   20  02:29:42   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S8 crc 35B8
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #   21  02:29:43   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S8 crc 5E16
+LIVE #   22  02:29:44   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S8 crc 03AB
+LIVE #   23  02:29:45   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S8 crc 6805
+LIVE #   24  02:29:46   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S8 crc 8B21
+LIVE #   25  02:29:47   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S8 crc E08F
+LIVE #   26  02:29:48   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S8 crc 6F8D
+LIVE #   27  02:29:49   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S8 crc 0423
+LIVE #   28  02:29:50   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S8 crc 9638
+LIVE #   29  02:29:51   BPM  76.5   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S8 crc E4A4
+LIVE #   30  02:29:52   BPM  77.2   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S8 crc D472
+LIVE #   31  02:29:53   BPM  77.9   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S8 crc 56A2
+LIVE #   32  02:29:54   BPM  81.1   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S8 crc EAC9
+LIVE #   33  02:29:55   BPM  83.2   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S8 crc F210
+LIVE #   34  02:29:56   BPM  85.7   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S8 crc A661
+LIVE #   35  02:29:57   BPM  87.6   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S8 crc 4EFB
+LIVE #   36  02:29:58   BPM  84.8   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S8 crc 83C2
+LIVE #   37  02:29:59   BPM  79.3   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S8 crc 9922
+LIVE #   38  02:30:00   BPM  78.7   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S8 crc 97F3
+LIVE #   39  02:30:01   BPM  79.0   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S8 crc 2158
+LIVE #   40  02:30:02   BPM  77.5   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S8 crc 3BCA
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #   41  02:30:03   BPM  77.8   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S8 crc B9FE
+LIVE #   42  02:30:04   BPM  78.9   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S8 crc 4A37
+LIVE #   43  02:30:05   BPM  84.1   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S8 crc 6516
+LIVE #   44  02:30:06   BPM  84.9   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S8 crc 7D34
+LIVE #   45  02:30:07   BPM  83.8   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S8 crc 76D1
+LIVE #   46  02:30:08   BPM  87.1   pNN50  59.1 %   OK                 | CMK-B2AE8559 S8 crc 1278
+LIVE #   47  02:30:09   BPM  87.7   pNN50  59.1 %   OK                 | CMK-B2AE8559 S8 crc 758C
+LIVE #   48  02:30:10   BPM  87.4   pNN50  59.1 %   OK                 | CMK-B2AE8559 S8 crc DA5F
+LIVE #   49  02:30:11   BPM  87.4   pNN50  59.1 %   OK                 | CMK-B2AE8559 S8 crc 59AB
+LIVE #   50  02:30:12   BPM  87.4   pNN50  59.1 %   OK                 | CMK-B2AE8559 S8 crc 5611
+LIVE #   51  02:30:13   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S8 crc 9FC0
+LIVE #   52  02:30:14   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S8 crc C27D
+LIVE #   53  02:30:15   BPM  88.8   pNN50  53.8 %   OK                 | CMK-B2AE8559 S8 crc 4327
+LIVE #   54  02:30:16   BPM  90.5   pNN50  53.8 %   OK                 | CMK-B2AE8559 S8 crc C6B0
+LIVE #   55  02:30:17   BPM  90.0   pNN50  53.8 %   OK                 | CMK-B2AE8559 S8 crc D344
+LIVE #   56  02:30:18   BPM  94.2   pNN50  58.6 %   OK                 | CMK-B2AE8559 S8 crc 455A
+LIVE #   57  02:30:19   BPM  91.2   pNN50  58.6 %   OK                 | CMK-B2AE8559 S8 crc 74E3
+LIVE #   58  02:30:20   BPM  86.8   pNN50  58.6 %   OK                 | CMK-B2AE8559 S8 crc 3C20
+LIVE #   59  02:30:21   BPM  82.0   pNN50  58.6 %   OK                 | CMK-B2AE8559 S8 crc 4851
+LIVE #   60  02:30:22   BPM  78.0   pNN50  58.6 %   OK                 | CMK-B2AE8559 S8 crc 1A65
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #   61  02:30:23   BPM  74.9   pNN50  54.3 %   OK                 | CMK-B2AE8559 S8 crc 6712
+LIVE #   62  02:30:24   BPM  79.9   pNN50  54.3 %   OK                 | CMK-B2AE8559 S8 crc 14BC
+LIVE #   63  02:30:25   BPM  82.2   pNN50  54.3 %   OK                 | CMK-B2AE8559 S8 crc 9BB1
+LIVE #   64  02:30:26   BPM  83.2   pNN50  54.3 %   OK                 | CMK-B2AE8559 S8 crc 6F40
+LIVE #   65  02:30:27   BPM  82.2   pNN50  54.3 %   OK                 | CMK-B2AE8559 S8 crc 3942
+LIVE #   66  02:30:28   BPM  83.1   pNN50  45.7 %   OK                 | CMK-B2AE8559 S8 crc 6D19
+LIVE #   67  02:30:29   BPM  85.2   pNN50  45.7 %   OK                 | CMK-B2AE8559 S8 crc 409B
+LIVE #   68  02:30:30   BPM  84.5   pNN50  45.7 %   OK                 | CMK-B2AE8559 S8 crc 72A1
+LIVE #   69  02:30:31   BPM  79.2   pNN50  45.7 %   OK                 | CMK-B2AE8559 S8 crc F9FB
+LIVE #   70  02:30:32   BPM  75.2   pNN50  45.7 %   OK                 | CMK-B2AE8559 S8 crc 5E8C
+LIVE #   71  02:30:33   BPM  73.3   pNN50  45.7 %   OK                 | CMK-B2AE8559 S8 crc DF11
+LIVE #   72  02:30:34   BPM  73.6   pNN50  45.7 %   OK                 | CMK-B2AE8559 S8 crc 4784
+LIVE #   73  02:30:35   BPM  72.2   pNN50  45.7 %   OK                 | CMK-B2AE8559 S8 crc 5999
+LIVE #   74  02:30:36   BPM  69.4   pNN50  45.7 %   OK                 | CMK-B2AE8559 S8 crc 500B
+LIVE #   75  02:30:37   BPM  69.0   pNN50  45.7 %   OK                 | CMK-B2AE8559 S8 crc 9BE0
+LIVE #   76  02:30:38   BPM  73.6   pNN50  44.1 %   OK                 | CMK-B2AE8559 S8 crc 3D38
+LIVE #   77  02:30:39   BPM  75.4   pNN50  44.1 %   OK                 | CMK-B2AE8559 S8 crc CEA5
+LIVE #   78  02:30:40   BPM  76.3   pNN50  44.1 %   OK                 | CMK-B2AE8559 S8 crc 00C8
+LIVE #   79  02:30:41   BPM  77.9   pNN50  44.1 %   OK                 | CMK-B2AE8559 S8 crc 6AEB
+LIVE #   80  02:30:42   BPM  78.2   pNN50  44.1 %   OK                 | CMK-B2AE8559 S8 crc 6085
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #   81  02:30:43   BPM  77.8   pNN50  44.4 %   OK                 | CMK-B2AE8559 S8 crc 1707
+LIVE #   82  02:30:44   BPM  75.6   pNN50  44.4 %   OK                 | CMK-B2AE8559 S8 crc D661
+LIVE #   83  02:30:45   BPM  76.3   pNN50  44.4 %   OK                 | CMK-B2AE8559 S8 crc ADAE
+LIVE #   84  02:30:46   BPM  76.9   pNN50  44.4 %   OK                 | CMK-B2AE8559 S8 crc B088
+LIVE #   85  02:30:47   BPM  78.7   pNN50  44.4 %   OK                 | CMK-B2AE8559 S8 crc 5442
+LIVE #   86  02:30:48   BPM  77.8   pNN50  35.9 %   OK                 | CMK-B2AE8559 S8 crc 058E
+LIVE #   87  02:30:49   BPM  78.6   pNN50  35.9 %   OK                 | CMK-B2AE8559 S8 crc 34B2
+LIVE #   88  02:30:50   BPM  78.3   pNN50  35.9 %   OK                 | CMK-B2AE8559 S8 crc 7F61
+LIVE #   89  02:30:51   BPM  78.7   pNN50  35.9 %   OK                 | CMK-B2AE8559 S8 crc B48A
+LIVE #   90  02:30:52   BPM  76.5   pNN50  35.9 %   OK                 | CMK-B2AE8559 S8 crc 042F
+LIVE #   91  02:30:53   BPM  77.6   pNN50  33.3 %   OK                 | CMK-B2AE8559 S8 crc 3608
+LIVE #   92  02:30:54   BPM  80.6   pNN50  33.3 %   OK                 | CMK-B2AE8559 S8 crc 7E97
+LIVE #   93  02:30:55   BPM  83.5   pNN50  33.3 %   OK                 | CMK-B2AE8559 S8 crc E158
+LIVE #   94  02:30:56   BPM  83.5   pNN50  33.3 %   OK                 | CMK-B2AE8559 S8 crc C05F
+LIVE #   95  02:30:57   BPM  81.3   pNN50  33.3 %   OK                 | CMK-B2AE8559 S8 crc 1C66
+LIVE #   96  02:30:58   BPM  80.4   pNN50  33.3 %   OK                 | CMK-B2AE8559 S8 crc D86B
+LIVE #   97  02:30:59   BPM  79.4   pNN50  33.3 %   OK                 | CMK-B2AE8559 S8 crc 0E95
+LIVE #   98  02:31:00   BPM  78.3   pNN50  33.3 %   OK                 | CMK-B2AE8559 S8 crc 708F
+LIVE #   99  02:31:01   BPM  74.8   pNN50  33.3 %   OK                 | CMK-B2AE8559 S8 crc B988
+LIVE #  100  02:31:02   BPM  73.9   pNN50  33.3 %   OK                 | CMK-B2AE8559 S8 crc EA25
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #  101  02:31:03   BPM  75.7   pNN50  25.6 %   OK                 | CMK-B2AE8559 S8 crc 6AA3
+LIVE #  102  02:31:04   BPM  79.0   pNN50  25.6 %   OK                 | CMK-B2AE8559 S8 crc F6E4
+LIVE #  103  02:31:05   BPM  81.1   pNN50  25.6 %   OK                 | CMK-B2AE8559 S8 crc 2BF3
+LIVE #  104  02:31:06   BPM  80.7   pNN50  25.6 %   OK                 | CMK-B2AE8559 S8 crc 3B02
+LIVE #  105  02:31:07   BPM  80.7   pNN50  25.6 %   OK                 | CMK-B2AE8559 S8 crc B8F6
+LIVE #  106  02:31:08   BPM  80.7   pNN50  21.1 %   OK                 | CMK-B2AE8559 S8 crc 66FC
+LIVE #  107  02:31:09   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S8 crc 8099
+LIVE #  108  02:31:10   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S8 crc 1282
+LIVE #  109  02:31:11   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S8 crc 792C
+LIVE #  110  02:31:12   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S8 crc C2CF
+LIVE #  111  02:31:13   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S8 crc A961
+LIVE #  112  02:31:14   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S8 crc F4DC
+EVT STOPPED (button)
+OK sessions:
+  S0001   CSV 1431 bytes     JSON 3499 bytes
+  S0002   CSV 333 bytes      JSON 609 bytes
+  S0003   CSV 1038 bytes     JSON 2261 bytes
+  S0004   CSV 653 bytes      JSON 1222 bytes
+  S0005   CSV 3633 bytes     JSON 9216 bytes
+  S0006   CSV -              JSON -
+  S0007   CSV 1622 bytes     JSON 3649 bytes
+  S0008   CSV 7501 bytes     JSON 19515 bytes
+OK 8 sessions
+OK BEGIN S0008.CSV as CSV
+seq,time,device,session,bpm,bpm_ok,pnn50,pnn50_ok,alarm,cause,clock_ok,crc
+# device=CMK-B2AE8559 start=2026-11-30T02:29:22 clock_ok=1 interval_s=1 count=0 bpm=70-130 unc=3 pnn50_lo=5.0 gate=100
+1,2026-11-30T02:29:23,CMK-B2AE8559,8,0.0,0,0.0,0,0,none,1,7C9F
+2,2026-11-30T02:29:24,CMK-B2AE8559,8,0.0,0,0.0,0,0,none,1,2122
+3,2026-11-30T02:29:25,CMK-B2AE8559,8,0.0,0,0.0,0,0,none,1,4A8C
+4,2026-11-30T02:29:26,CMK-B2AE8559,8,0.0,0,0.0,0,0,none,1,A9A8
+5,2026-11-30T02:29:27,CMK-B2AE8559,8,0.0,0,0.0,0,0,none,1,C206
+6,2026-11-30T02:29:28,CMK-B2AE8559,8,0.0,0,0.0,0,0,none,1,4D04
+7,2026-11-30T02:29:29,CMK-B2AE8559,8,0.0,0,0.0,0,0,none,1,26AA
+8,2026-11-30T02:29:30,CMK-B2AE8559,8,0.0,0,0.0,0,0,none,1,B4B1
+9,2026-11-30T02:29:31,CMK-B2AE8559,8,0.0,0,0.0,0,0,none,1,DF1F
+10,2026-11-30T02:29:32,CMK-B2AE8559,8,0.0,0,0.0,0,0,none,1,03E0
+11,2026-11-30T02:29:33,CMK-B2AE8559,8,0.0,0,0.0,0,0,none,1,684E
+12,2026-11-30T02:29:34,CMK-B2AE8559,8,0.0,0,0.0,0,0,none,1,35F3
+13,2026-11-30T02:29:35,CMK-B2AE8559,8,0.0,0,0.0,0,0,none,1,5E5D
+14,2026-11-30T02:29:36,CMK-B2AE8559,8,0.0,0,0.0,0,0,none,1,BD79
+15,2026-11-30T02:29:37,CMK-B2AE8559,8,0.0,0,0.0,0,0,none,1,D6D7
+16,2026-11-30T02:29:38,CMK-B2AE8559,8,0.0,0,0.0,0,0,none,1,59D5
+17,2026-11-30T02:29:39,CMK-B2AE8559,8,0.0,0,0.0,0,0,none,1,327B
+18,2026-11-30T02:29:40,CMK-B2AE8559,8,0.0,0,0.0,0,0,none,1,DB78
+19,2026-11-30T02:29:41,CMK-B2AE8559,8,0.0,0,0.0,0,0,none,1,B0D6
+20,2026-11-30T02:29:42,CMK-B2AE8559,8,0.0,0,0.0,0,0,none,1,35B8
+21,2026-11-30T02:29:43,CMK-B2AE8559,8,0.0,0,0.0,0,0,none,1,5E16
+22,2026-11-30T02:29:44,CMK-B2AE8559,8,0.0,0,0.0,0,0,none,1,03AB
+23,2026-11-30T02:29:45,CMK-B2AE8559,8,0.0,0,0.0,0,0,none,1,6805
+24,2026-11-30T02:29:46,CMK-B2AE8559,8,0.0,0,0.0,0,0,none,1,8B21
+25,2026-11-30T02:29:47,CMK-B2AE8559,8,0.0,0,0.0,0,0,none,1,E08F
+26,2026-11-30T02:29:48,CMK-B2AE8559,8,0.0,0,0.0,0,0,none,1,6F8D
+27,2026-11-30T02:29:49,CMK-B2AE8559,8,0.0,0,0.0,0,0,none,1,0423
+28,2026-11-30T02:29:50,CMK-B2AE8559,8,0.0,0,0.0,0,0,none,1,9638
+29,2026-11-30T02:29:51,CMK-B2AE8559,8,76.5,1,0.0,0,0,none,1,E4A4
+30,2026-11-30T02:29:52,CMK-B2AE8559,8,77.2,1,0.0,0,0,none,1,D472
+31,2026-11-30T02:29:53,CMK-B2AE8559,8,77.9,1,0.0,0,0,none,1,56A2
+32,2026-11-30T02:29:54,CMK-B2AE8559,8,81.1,1,0.0,0,0,none,1,EAC9
+33,2026-11-30T02:29:55,CMK-B2AE8559,8,83.2,1,0.0,0,0,none,1,F210
+34,2026-11-30T02:29:56,CMK-B2AE8559,8,85.7,1,0.0,0,0,none,1,A661
+35,2026-11-30T02:29:57,CMK-B2AE8559,8,87.6,1,0.0,0,0,none,1,4EFB
+36,2026-11-30T02:29:58,CMK-B2AE8559,8,84.8,1,0.0,0,0,none,1,83C2
+37,2026-11-30T02:29:59,CMK-B2AE8559,8,79.3,1,0.0,0,0,none,1,9922
+38,2026-11-30T02:30:00,CMK-B2AE8559,8,78.7,1,0.0,0,0,none,1,97F3
+39,2026-11-30T02:30:01,CMK-B2AE8559,8,79.0,1,0.0,0,0,none,1,2158
+40,2026-11-30T02:30:02,CMK-B2AE8559,8,77.5,1,0.0,0,0,none,1,3BCA
+41,2026-11-30T02:30:03,CMK-B2AE8559,8,77.8,1,0.0,0,0,none,1,B9FE
+42,2026-11-30T02:30:04,CMK-B2AE8559,8,78.9,1,0.0,0,0,none,1,4A37
+43,2026-11-30T02:30:05,CMK-B2AE8559,8,84.1,1,0.0,0,0,none,1,6516
+44,2026-11-30T02:30:06,CMK-B2AE8559,8,84.9,1,0.0,0,0,none,1,7D34
+45,2026-11-30T02:30:07,CMK-B2AE8559,8,83.8,1,0.0,0,0,none,1,76D1
+46,2026-11-30T02:30:08,CMK-B2AE8559,8,87.1,1,59.1,1,0,none,1,1278
+47,2026-11-30T02:30:09,CMK-B2AE8559,8,87.7,1,59.1,1,0,none,1,758C
+48,2026-11-30T02:30:10,CMK-B2AE8559,8,87.4,1,59.1,1,0,none,1,DA5F
+49,2026-11-30T02:30:11,CMK-B2AE8559,8,87.4,1,59.1,1,0,none,1,59AB
+50,2026-11-30T02:30:12,CMK-B2AE8559,8,87.4,1,59.1,1,0,none,1,5611
+51,2026-11-30T02:30:13,CMK-B2AE8559,8,0.0,0,0.0,0,0,none,1,9FC0
+52,2026-11-30T02:30:14,CMK-B2AE8559,8,0.0,0,0.0,0,0,none,1,C27D
+53,2026-11-30T02:30:15,CMK-B2AE8559,8,88.8,1,53.8,1,0,none,1,4327
+54,2026-11-30T02:30:16,CMK-B2AE8559,8,90.5,1,53.8,1,0,none,1,C6B0
+55,2026-11-30T02:30:17,CMK-B2AE8559,8,90.0,1,53.8,1,0,none,1,D344
+56,2026-11-30T02:30:18,CMK-B2AE8559,8,94.2,1,58.6,1,0,none,1,455A
+57,2026-11-30T02:30:19,CMK-B2AE8559,8,91.2,1,58.6,1,0,none,1,74E3
+58,2026-11-30T02:30:20,CMK-B2AE8559,8,86.8,1,58.6,1,0,none,1,3C20
+59,2026-11-30T02:30:21,CMK-B2AE8559,8,82.0,1,58.6,1,0,none,1,4851
+60,2026-11-30T02:30:22,CMK-B2AE8559,8,78.0,1,58.6,1,0,none,1,1A65
+61,2026-11-30T02:30:23,CMK-B2AE8559,8,74.9,1,54.3,1,0,none,1,6712
+62,2026-11-30T02:30:24,CMK-B2AE8559,8,79.9,1,54.3,1,0,none,1,14BC
+63,2026-11-30T02:30:25,CMK-B2AE8559,8,82.2,1,54.3,1,0,none,1,9BB1
+64,2026-11-30T02:30:26,CMK-B2AE8559,8,83.2,1,54.3,1,0,none,1,6F40
+65,2026-11-30T02:30:27,CMK-B2AE8559,8,82.2,1,54.3,1,0,none,1,3942
+66,2026-11-30T02:30:28,CMK-B2AE8559,8,83.1,1,45.7,1,0,none,1,6D19
+67,2026-11-30T02:30:29,CMK-B2AE8559,8,85.2,1,45.7,1,0,none,1,409B
+68,2026-11-30T02:30:30,CMK-B2AE8559,8,84.5,1,45.7,1,0,none,1,72A1
+69,2026-11-30T02:30:31,CMK-B2AE8559,8,79.2,1,45.7,1,0,none,1,F9FB
+70,2026-11-30T02:30:32,CMK-B2AE8559,8,75.2,1,45.7,1,0,none,1,5E8C
+71,2026-11-30T02:30:33,CMK-B2AE8559,8,73.3,1,45.7,1,0,none,1,DF11
+72,2026-11-30T02:30:34,CMK-B2AE8559,8,73.6,1,45.7,1,0,none,1,4784
+73,2026-11-30T02:30:35,CMK-B2AE8559,8,72.2,1,45.7,1,0,none,1,5999
+74,2026-11-30T02:30:36,CMK-B2AE8559,8,69.4,1,45.7,1,0,none,1,500B
+75,2026-11-30T02:30:37,CMK-B2AE8559,8,69.0,1,45.7,1,0,none,1,9BE0
+76,2026-11-30T02:30:38,CMK-B2AE8559,8,73.6,1,44.1,1,0,none,1,3D38
+77,2026-11-30T02:30:39,CMK-B2AE8559,8,75.4,1,44.1,1,0,none,1,CEA5
+78,2026-11-30T02:30:40,CMK-B2AE8559,8,76.3,1,44.1,1,0,none,1,00C8
+79,2026-11-30T02:30:41,CMK-B2AE8559,8,77.9,1,44.1,1,0,none,1,6AEB
+80,2026-11-30T02:30:42,CMK-B2AE8559,8,78.2,1,44.1,1,0,none,1,6085
+81,2026-11-30T02:30:43,CMK-B2AE8559,8,77.8,1,44.4,1,0,none,1,1707
+82,2026-11-30T02:30:44,CMK-B2AE8559,8,75.6,1,44.4,1,0,none,1,D661
+83,2026-11-30T02:30:45,CMK-B2AE8559,8,76.3,1,44.4,1,0,none,1,ADAE
+84,2026-11-30T02:30:46,CMK-B2AE8559,8,76.9,1,44.4,1,0,none,1,B088
+85,2026-11-30T02:30:47,CMK-B2AE8559,8,78.7,1,44.4,1,0,none,1,5442
+86,2026-11-30T02:30:48,CMK-B2AE8559,8,77.8,1,35.9,1,0,none,1,058E
+87,2026-11-30T02:30:49,CMK-B2AE8559,8,78.6,1,35.9,1,0,none,1,34B2
+88,2026-11-30T02:30:50,CMK-B2AE8559,8,78.3,1,35.9,1,0,none,1,7F61
+89,2026-11-30T02:30:51,CMK-B2AE8559,8,78.7,1,35.9,1,0,none,1,B48A
+90,2026-11-30T02:30:52,CMK-B2AE8559,8,76.5,1,35.9,1,0,none,1,042F
+91,2026-11-30T02:30:53,CMK-B2AE8559,8,77.6,1,33.3,1,0,none,1,3608
+92,2026-11-30T02:30:54,CMK-B2AE8559,8,80.6,1,33.3,1,0,none,1,7E97
+93,2026-11-30T02:30:55,CMK-B2AE8559,8,83.5,1,33.3,1,0,none,1,E158
+94,2026-11-30T02:30:56,CMK-B2AE8559,8,83.5,1,33.3,1,0,none,1,C05F
+95,2026-11-30T02:30:57,CMK-B2AE8559,8,81.3,1,33.3,1,0,none,1,1C66
+96,2026-11-30T02:30:58,CMK-B2AE8559,8,80.4,1,33.3,1,0,none,1,D86B
+97,2026-11-30T02:30:59,CMK-B2AE8559,8,79.4,1,33.3,1,0,none,1,0E95
+98,2026-11-30T02:31:00,CMK-B2AE8559,8,78.3,1,33.3,1,0,none,1,708F
+99,2026-11-30T02:31:01,CMK-B2AE8559,8,74.8,1,33.3,1,0,none,1,B988
+100,2026-11-30T02:31:02,CMK-B2AE8559,8,73.9,1,33.3,1,0,none,1,EA25
+101,2026-11-30T02:31:03,CMK-B2AE8559,8,75.7,1,25.6,1,0,none,1,6AA3
+102,2026-11-30T02:31:04,CMK-B2AE8559,8,79.0,1,25.6,1,0,none,1,F6E4
+103,2026-11-30T02:31:05,CMK-B2AE8559,8,81.1,1,25.6,1,0,none,1,2BF3
+104,2026-11-30T02:31:06,CMK-B2AE8559,8,80.7,1,25.6,1,0,none,1,3B02
+105,2026-11-30T02:31:07,CMK-B2AE8559,8,80.7,1,25.6,1,0,none,1,B8F6
+106,2026-11-30T02:31:08,CMK-B2AE8559,8,80.7,1,21.1,1,0,none,1,66FC
+107,2026-11-30T02:31:09,CMK-B2AE8559,8,0.0,0,0.0,0,0,none,1,8099
+108,2026-11-30T02:31:10,CMK-B2AE8559,8,0.0,0,0.0,0,0,none,1,1282
+109,2026-11-30T02:31:11,CMK-B2AE8559,8,0.0,0,0.0,0,0,none,1,792C
+110,2026-11-30T02:31:12,CMK-B2AE8559,8,0.0,0,0.0,0,0,none,1,C2CF
+111,2026-11-30T02:31:13,CMK-B2AE8559,8,0.0,0,0.0,0,0,none,1,A961
+112,2026-11-30T02:31:14,CMK-B2AE8559,8,0.0,0,0.0,0,0,none,1,F4DC
+OK END records=112 ok=112 damaged=0
+OK BEGIN S0008.JSN as JSON
+{"seq":1,"time":"2026-11-30T02:29:23","device":"CMK-B2AE8559","session":8,"bpm":0.0,"bpm_ok":0,"pnn50":0.0,"pnn50_ok":0,"alarm":0,"cause":"none","clock_ok":1,"crc":"7C9F"}
+{"seq":2,"time":"2026-11-30T02:29:24","device":"CMK-B2AE8559","session":8,"bpm":0.0,"bpm_ok":0,"pnn50":0.0,"pnn50_ok":0,"alarm":0,"cause":"none","clock_ok":1,"crc":"2122"}
+{"seq":3,"time":"2026-11-30T02:29:25","device":"CMK-B2AE8559","session":8,"bpm":0.0,"bpm_ok":0,"pnn50":0.0,"pnn50_ok":0,"alarm":0,"cause":"none","clock_ok":1,"crc":"4A8C"}
+{"seq":4,"time":"2026-11-30T02:29:26","device":"CMK-B2AE8559","session":8,"bpm":0.0,"bpm_ok":0,"pnn50":0.0,"pnn50_ok":0,"alarm":0,"cause":"none","clock_ok":1,"crc":"A9A8"}
+{"seq":5,"time":"2026-11-30T02:29:27","device":"CMK-B2AE8559","session":8,"bpm":0.0,"bpm_ok":0,"pnn50":0.0,"pnn50_ok":0,"alarm":0,"cause":"none","clock_ok":1,"crc":"C206"}
+{"seq":6,"time":"2026-11-30T02:29:28","device":"CMK-B2AE8559","session":8,"bpm":0.0,"bpm_ok":0,"pnn50":0.0,"pnn50_ok":0,"alarm":0,"cause":"none","clock_ok":1,"crc":"4D04"}
+{"seq":7,"time":"2026-11-30T02:29:29","device":"CMK-B2AE8559","session":8,"bpm":0.0,"bpm_ok":0,"pnn50":0.0,"pnn50_ok":0,"alarm":0,"cause":"none","clock_ok":1,"crc":"26AA"}
+{"seq":8,"time":"2026-11-30T02:29:30","device":"CMK-B2AE8559","session":8,"bpm":0.0,"bpm_ok":0,"pnn50":0.0,"pnn50_ok":0,"alarm":0,"cause":"none","clock_ok":1,"crc":"B4B1"}
+{"seq":9,"time":"2026-11-30T02:29:31","device":"CMK-B2AE8559","session":8,"bpm":0.0,"bpm_ok":0,"pnn50":0.0,"pnn50_ok":0,"alarm":0,"cause":"none","clock_ok":1,"crc":"DF1F"}
+{"seq":10,"time":"2026-11-30T02:29:32","device":"CMK-B2AE8559","session":8,"bpm":0.0,"bpm_ok":0,"pnn50":0.0,"pnn50_ok":0,"alarm":0,"cause":"none","clock_ok":1,"crc":"03E0"}
+{"seq":11,"time":"2026-11-30T02:29:33","device":"CMK-B2AE8559","session":8,"bpm":0.0,"bpm_ok":0,"pnn50":0.0,"pnn50_ok":0,"alarm":0,"cause":"none","clock_ok":1,"crc":"684E"}
+{"seq":12,"time":"2026-11-30T02:29:34","device":"CMK-B2AE8559","session":8,"bpm":0.0,"bpm_ok":0,"pnn50":0.0,"pnn50_ok":0,"alarm":0,"cause":"none","clock_ok":1,"crc":"35F3"}
+{"seq":13,"time":"2026-11-30T02:29:35","device":"CMK-B2AE8559","session":8,"bpm":0.0,"bpm_ok":0,"pnn50":0.0,"pnn50_ok":0,"alarm":0,"cause":"none","clock_ok":1,"crc":"5E5D"}
+{"seq":14,"time":"2026-11-30T02:29:36","device":"CMK-B2AE8559","session":8,"bpm":0.0,"bpm_ok":0,"pnn50":0.0,"pnn50_ok":0,"alarm":0,"cause":"none","clock_ok":1,"crc":"BD79"}
+{"seq":15,"time":"2026-11-30T02:29:37","device":"CMK-B2AE8559","session":8,"bpm":0.0,"bpm_ok":0,"pnn50":0.0,"pnn50_ok":0,"alarm":0,"cause":"none","clock_ok":1,"crc":"D6D7"}
+{"seq":16,"time":"2026-11-30T02:29:38","device":"CMK-B2AE8559","session":8,"bpm":0.0,"bpm_ok":0,"pnn50":0.0,"pnn50_ok":0,"alarm":0,"cause":"none","clock_ok":1,"crc":"59D5"}
+{"seq":17,"time":"2026-11-30T02:29:39","device":"CMK-B2AE8559","session":8,"bpm":0.0,"bpm_ok":0,"pnn50":0.0,"pnn50_ok":0,"alarm":0,"cause":"none","clock_ok":1,"crc":"327B"}
+{"seq":18,"time":"2026-11-30T02:29:40","device":"CMK-B2AE8559","session":8,"bpm":0.0,"bpm_ok":0,"pnn50":0.0,"pnn50_ok":0,"alarm":0,"cause":"none","clock_ok":1,"crc":"DB78"}
+{"seq":19,"time":"2026-11-30T02:29:41","device":"CMK-B2AE8559","session":8,"bpm":0.0,"bpm_ok":0,"pnn50":0.0,"pnn50_ok":0,"alarm":0,"cause":"none","clock_ok":1,"crc":"B0D6"}
+{"seq":20,"time":"2026-11-30T02:29:42","device":"CMK-B2AE8559","session":8,"bpm":0.0,"bpm_ok":0,"pnn50":0.0,"pnn50_ok":0,"alarm":0,"cause":"none","clock_ok":1,"crc":"35B8"}
+{"seq":21,"time":"2026-11-30T02:29:43","device":"CMK-B2AE8559","session":8,"bpm":0.0,"bpm_ok":0,"pnn50":0.0,"pnn50_ok":0,"alarm":0,"cause":"none","clock_ok":1,"crc":"5E16"}
+{"seq":22,"time":"2026-11-30T02:29:44","device":"CMK-B2AE8559","session":8,"bpm":0.0,"bpm_ok":0,"pnn50":0.0,"pnn50_ok":0,"alarm":0,"cause":"none","clock_ok":1,"crc":"03AB"}
+{"seq":23,"time":"2026-11-30T02:29:45","device":"CMK-B2AE8559","session":8,"bpm":0.0,"bpm_ok":0,"pnn50":0.0,"pnn50_ok":0,"alarm":0,"cause":"none","clock_ok":1,"crc":"6805"}
+{"seq":24,"time":"2026-11-30T02:29:46","device":"CMK-B2AE8559","session":8,"bpm":0.0,"bpm_ok":0,"pnn50":0.0,"pnn50_ok":0,"alarm":0,"cause":"none","clock_ok":1,"crc":"8B21"}
+{"seq":25,"time":"2026-11-30T02:29:47","device":"CMK-B2AE8559","session":8,"bpm":0.0,"bpm_ok":0,"pnn50":0.0,"pnn50_ok":0,"alarm":0,"cause":"none","clock_ok":1,"crc":"E08F"}
+{"seq":26,"time":"2026-11-30T02:29:48","device":"CMK-B2AE8559","session":8,"bpm":0.0,"bpm_ok":0,"pnn50":0.0,"pnn50_ok":0,"alarm":0,"cause":"none","clock_ok":1,"crc":"6F8D"}
+{"seq":27,"time":"2026-11-30T02:29:49","device":"CMK-B2AE8559","session":8,"bpm":0.0,"bpm_ok":0,"pnn50":0.0,"pnn50_ok":0,"alarm":0,"cause":"none","clock_ok":1,"crc":"0423"}
+{"seq":28,"time":"2026-11-30T02:29:50","device":"CMK-B2AE8559","session":8,"bpm":0.0,"bpm_ok":0,"pnn50":0.0,"pnn50_ok":0,"alarm":0,"cause":"none","clock_ok":1,"crc":"9638"}
+{"seq":29,"time":"2026-11-30T02:29:51","device":"CMK-B2AE8559","session":8,"bpm":76.5,"bpm_ok":1,"pnn50":0.0,"pnn50_ok":0,"alarm":0,"cause":"none","clock_ok":1,"crc":"E4A4"}
+{"seq":30,"time":"2026-11-30T02:29:52","device":"CMK-B2AE8559","session":8,"bpm":77.2,"bpm_ok":1,"pnn50":0.0,"pnn50_ok":0,"alarm":0,"cause":"none","clock_ok":1,"crc":"D472"}
+{"seq":31,"time":"2026-11-30T02:29:53","device":"CMK-B2AE8559","session":8,"bpm":77.9,"bpm_ok":1,"pnn50":0.0,"pnn50_ok":0,"alarm":0,"cause":"none","clock_ok":1,"crc":"56A2"}
+{"seq":32,"time":"2026-11-30T02:29:54","device":"CMK-B2AE8559","session":8,"bpm":81.1,"bpm_ok":1,"pnn50":0.0,"pnn50_ok":0,"alarm":0,"cause":"none","clock_ok":1,"crc":"EAC9"}
+{"seq":33,"time":"2026-11-30T02:29:55","device":"CMK-B2AE8559","session":8,"bpm":83.2,"bpm_ok":1,"pnn50":0.0,"pnn50_ok":0,"alarm":0,"cause":"none","clock_ok":1,"crc":"F210"}
+{"seq":34,"time":"2026-11-30T02:29:56","device":"CMK-B2AE8559","session":8,"bpm":85.7,"bpm_ok":1,"pnn50":0.0,"pnn50_ok":0,"alarm":0,"cause":"none","clock_ok":1,"crc":"A661"}
+{"seq":35,"time":"2026-11-30T02:29:57","device":"CMK-B2AE8559","session":8,"bpm":87.6,"bpm_ok":1,"pnn50":0.0,"pnn50_ok":0,"alarm":0,"cause":"none","clock_ok":1,"crc":"4EFB"}
+{"seq":36,"time":"2026-11-30T02:29:58","device":"CMK-B2AE8559","session":8,"bpm":84.8,"bpm_ok":1,"pnn50":0.0,"pnn50_ok":0,"alarm":0,"cause":"none","clock_ok":1,"crc":"83C2"}
+{"seq":37,"time":"2026-11-30T02:29:59","device":"CMK-B2AE8559","session":8,"bpm":79.3,"bpm_ok":1,"pnn50":0.0,"pnn50_ok":0,"alarm":0,"cause":"none","clock_ok":1,"crc":"9922"}
+{"seq":38,"time":"2026-11-30T02:30:00","device":"CMK-B2AE8559","session":8,"bpm":78.7,"bpm_ok":1,"pnn50":0.0,"pnn50_ok":0,"alarm":0,"cause":"none","clock_ok":1,"crc":"97F3"}
+{"seq":39,"time":"2026-11-30T02:30:01","device":"CMK-B2AE8559","session":8,"bpm":79.0,"bpm_ok":1,"pnn50":0.0,"pnn50_ok":0,"alarm":0,"cause":"none","clock_ok":1,"crc":"2158"}
+{"seq":40,"time":"2026-11-30T02:30:02","device":"CMK-B2AE8559","session":8,"bpm":77.5,"bpm_ok":1,"pnn50":0.0,"pnn50_ok":0,"alarm":0,"cause":"none","clock_ok":1,"crc":"3BCA"}
+{"seq":41,"time":"2026-11-30T02:30:03","device":"CMK-B2AE8559","session":8,"bpm":77.8,"bpm_ok":1,"pnn50":0.0,"pnn50_ok":0,"alarm":0,"cause":"none","clock_ok":1,"crc":"B9FE"}
+{"seq":42,"time":"2026-11-30T02:30:04","device":"CMK-B2AE8559","session":8,"bpm":78.9,"bpm_ok":1,"pnn50":0.0,"pnn50_ok":0,"alarm":0,"cause":"none","clock_ok":1,"crc":"4A37"}
+{"seq":43,"time":"2026-11-30T02:30:05","device":"CMK-B2AE8559","session":8,"bpm":84.1,"bpm_ok":1,"pnn50":0.0,"pnn50_ok":0,"alarm":0,"cause":"none","clock_ok":1,"crc":"6516"}
+{"seq":44,"time":"2026-11-30T02:30:06","device":"CMK-B2AE8559","session":8,"bpm":84.9,"bpm_ok":1,"pnn50":0.0,"pnn50_ok":0,"alarm":0,"cause":"none","clock_ok":1,"crc":"7D34"}
+{"seq":45,"time":"2026-11-30T02:30:07","device":"CMK-B2AE8559","session":8,"bpm":83.8,"bpm_ok":1,"pnn50":0.0,"pnn50_ok":0,"alarm":0,"cause":"none","clock_ok":1,"crc":"76D1"}
+{"seq":46,"time":"2026-11-30T02:30:08","device":"CMK-B2AE8559","session":8,"bpm":87.1,"bpm_ok":1,"pnn50":59.1,"pnn50_ok":1,"alarm":0,"cause":"none","clock_ok":1,"crc":"1278"}
+{"seq":47,"time":"2026-11-30T02:30:09","device":"CMK-B2AE8559","session":8,"bpm":87.7,"bpm_ok":1,"pnn50":59.1,"pnn50_ok":1,"alarm":0,"cause":"none","clock_ok":1,"crc":"758C"}
+{"seq":48,"time":"2026-11-30T02:30:10","device":"CMK-B2AE8559","session":8,"bpm":87.4,"bpm_ok":1,"pnn50":59.1,"pnn50_ok":1,"alarm":0,"cause":"none","clock_ok":1,"crc":"DA5F"}
+{"seq":49,"time":"2026-11-30T02:30:11","device":"CMK-B2AE8559","session":8,"bpm":87.4,"bpm_ok":1,"pnn50":59.1,"pnn50_ok":1,"alarm":0,"cause":"none","clock_ok":1,"crc":"59AB"}
+{"seq":50,"time":"2026-11-30T02:30:12","device":"CMK-B2AE8559","session":8,"bpm":87.4,"bpm_ok":1,"pnn50":59.1,"pnn50_ok":1,"alarm":0,"cause":"none","clock_ok":1,"crc":"5611"}
+{"seq":51,"time":"2026-11-30T02:30:13","device":"CMK-B2AE8559","session":8,"bpm":0.0,"bpm_ok":0,"pnn50":0.0,"pnn50_ok":0,"alarm":0,"cause":"none","clock_ok":1,"crc":"9FC0"}
+{"seq":52,"time":"2026-11-30T02:30:14","device":"CMK-B2AE8559","session":8,"bpm":0.0,"bpm_ok":0,"pnn50":0.0,"pnn50_ok":0,"alarm":0,"cause":"none","clock_ok":1,"crc":"C27D"}
+{"seq":53,"time":"2026-11-30T02:30:15","device":"CMK-B2AE8559","session":8,"bpm":88.8,"bpm_ok":1,"pnn50":53.8,"pnn50_ok":1,"alarm":0,"cause":"none","clock_ok":1,"crc":"4327"}
+{"seq":54,"time":"2026-11-30T02:30:16","device":"CMK-B2AE8559","session":8,"bpm":90.5,"bpm_ok":1,"pnn50":53.8,"pnn50_ok":1,"alarm":0,"cause":"none","clock_ok":1,"crc":"C6B0"}
+{"seq":55,"time":"2026-11-30T02:30:17","device":"CMK-B2AE8559","session":8,"bpm":90.0,"bpm_ok":1,"pnn50":53.8,"pnn50_ok":1,"alarm":0,"cause":"none","clock_ok":1,"crc":"D344"}
+{"seq":56,"time":"2026-11-30T02:30:18","device":"CMK-B2AE8559","session":8,"bpm":94.2,"bpm_ok":1,"pnn50":58.6,"pnn50_ok":1,"alarm":0,"cause":"none","clock_ok":1,"crc":"455A"}
+{"seq":57,"time":"2026-11-30T02:30:19","device":"CMK-B2AE8559","session":8,"bpm":91.2,"bpm_ok":1,"pnn50":58.6,"pnn50_ok":1,"alarm":0,"cause":"none","clock_ok":1,"crc":"74E3"}
+{"seq":58,"time":"2026-11-30T02:30:20","device":"CMK-B2AE8559","session":8,"bpm":86.8,"bpm_ok":1,"pnn50":58.6,"pnn50_ok":1,"alarm":0,"cause":"none","clock_ok":1,"crc":"3C20"}
+{"seq":59,"time":"2026-11-30T02:30:21","device":"CMK-B2AE8559","session":8,"bpm":82.0,"bpm_ok":1,"pnn50":58.6,"pnn50_ok":1,"alarm":0,"cause":"none","clock_ok":1,"crc":"4851"}
+{"seq":60,"time":"2026-11-30T02:30:22","device":"CMK-B2AE8559","session":8,"bpm":78.0,"bpm_ok":1,"pnn50":58.6,"pnn50_ok":1,"alarm":0,"cause":"none","clock_ok":1,"crc":"1A65"}
+{"seq":61,"time":"2026-11-30T02:30:23","device":"CMK-B2AE8559","session":8,"bpm":74.9,"bpm_ok":1,"pnn50":54.3,"pnn50_ok":1,"alarm":0,"cause":"none","clock_ok":1,"crc":"6712"}
+{"seq":62,"time":"2026-11-30T02:30:24","device":"CMK-B2AE8559","session":8,"bpm":79.9,"bpm_ok":1,"pnn50":54.3,"pnn50_ok":1,"alarm":0,"cause":"none","clock_ok":1,"crc":"14BC"}
+{"seq":63,"time":"2026-11-30T02:30:25","device":"CMK-B2AE8559","session":8,"bpm":82.2,"bpm_ok":1,"pnn50":54.3,"pnn50_ok":1,"alarm":0,"cause":"none","clock_ok":1,"crc":"9BB1"}
+{"seq":64,"time":"2026-11-30T02:30:26","device":"CMK-B2AE8559","session":8,"bpm":83.2,"bpm_ok":1,"pnn50":54.3,"pnn50_ok":1,"alarm":0,"cause":"none","clock_ok":1,"crc":"6F40"}
+{"seq":65,"time":"2026-11-30T02:30:27","device":"CMK-B2AE8559","session":8,"bpm":82.2,"bpm_ok":1,"pnn50":54.3,"pnn50_ok":1,"alarm":0,"cause":"none","clock_ok":1,"crc":"3942"}
+{"seq":66,"time":"2026-11-30T02:30:28","device":"CMK-B2AE8559","session":8,"bpm":83.1,"bpm_ok":1,"pnn50":45.7,"pnn50_ok":1,"alarm":0,"cause":"none","clock_ok":1,"crc":"6D19"}
+{"seq":67,"time":"2026-11-30T02:30:29","device":"CMK-B2AE8559","session":8,"bpm":85.2,"bpm_ok":1,"pnn50":45.7,"pnn50_ok":1,"alarm":0,"cause":"none","clock_ok":1,"crc":"409B"}
+{"seq":68,"time":"2026-11-30T02:30:30","device":"CMK-B2AE8559","session":8,"bpm":84.5,"bpm_ok":1,"pnn50":45.7,"pnn50_ok":1,"alarm":0,"cause":"none","clock_ok":1,"crc":"72A1"}
+{"seq":69,"time":"2026-11-30T02:30:31","device":"CMK-B2AE8559","session":8,"bpm":79.2,"bpm_ok":1,"pnn50":45.7,"pnn50_ok":1,"alarm":0,"cause":"none","clock_ok":1,"crc":"F9FB"}
+{"seq":70,"time":"2026-11-30T02:30:32","device":"CMK-B2AE8559","session":8,"bpm":75.2,"bpm_ok":1,"pnn50":45.7,"pnn50_ok":1,"alarm":0,"cause":"none","clock_ok":1,"crc":"5E8C"}
+{"seq":71,"time":"2026-11-30T02:30:33","device":"CMK-B2AE8559","session":8,"bpm":73.3,"bpm_ok":1,"pnn50":45.7,"pnn50_ok":1,"alarm":0,"cause":"none","clock_ok":1,"crc":"DF11"}
+{"seq":72,"time":"2026-11-30T02:30:34","device":"CMK-B2AE8559","session":8,"bpm":73.6,"bpm_ok":1,"pnn50":45.7,"pnn50_ok":1,"alarm":0,"cause":"none","clock_ok":1,"crc":"4784"}
+{"seq":73,"time":"2026-11-30T02:30:35","device":"CMK-B2AE8559","session":8,"bpm":72.2,"bpm_ok":1,"pnn50":45.7,"pnn50_ok":1,"alarm":0,"cause":"none","clock_ok":1,"crc":"5999"}
+{"seq":74,"time":"2026-11-30T02:30:36","device":"CMK-B2AE8559","session":8,"bpm":69.4,"bpm_ok":1,"pnn50":45.7,"pnn50_ok":1,"alarm":0,"cause":"none","clock_ok":1,"crc":"500B"}
+{"seq":75,"time":"2026-11-30T02:30:37","device":"CMK-B2AE8559","session":8,"bpm":69.0,"bpm_ok":1,"pnn50":45.7,"pnn50_ok":1,"alarm":0,"cause":"none","clock_ok":1,"crc":"9BE0"}
+{"seq":76,"time":"2026-11-30T02:30:38","device":"CMK-B2AE8559","session":8,"bpm":73.6,"bpm_ok":1,"pnn50":44.1,"pnn50_ok":1,"alarm":0,"cause":"none","clock_ok":1,"crc":"3D38"}
+{"seq":77,"time":"2026-11-30T02:30:39","device":"CMK-B2AE8559","session":8,"bpm":75.4,"bpm_ok":1,"pnn50":44.1,"pnn50_ok":1,"alarm":0,"cause":"none","clock_ok":1,"crc":"CEA5"}
+{"seq":78,"time":"2026-11-30T02:30:40","device":"CMK-B2AE8559","session":8,"bpm":76.3,"bpm_ok":1,"pnn50":44.1,"pnn50_ok":1,"alarm":0,"cause":"none","clock_ok":1,"crc":"00C8"}
+{"seq":79,"time":"2026-11-30T02:30:41","device":"CMK-B2AE8559","session":8,"bpm":77.9,"bpm_ok":1,"pnn50":44.1,"pnn50_ok":1,"alarm":0,"cause":"none","clock_ok":1,"crc":"6AEB"}
+{"seq":80,"time":"2026-11-30T02:30:42","device":"CMK-B2AE8559","session":8,"bpm":78.2,"bpm_ok":1,"pnn50":44.1,"pnn50_ok":1,"alarm":0,"cause":"none","clock_ok":1,"crc":"6085"}
+{"seq":81,"time":"2026-11-30T02:30:43","device":"CMK-B2AE8559","session":8,"bpm":77.8,"bpm_ok":1,"pnn50":44.4,"pnn50_ok":1,"alarm":0,"cause":"none","clock_ok":1,"crc":"1707"}
+{"seq":82,"time":"2026-11-30T02:30:44","device":"CMK-B2AE8559","session":8,"bpm":75.6,"bpm_ok":1,"pnn50":44.4,"pnn50_ok":1,"alarm":0,"cause":"none","clock_ok":1,"crc":"D661"}
+{"seq":83,"time":"2026-11-30T02:30:45","device":"CMK-B2AE8559","session":8,"bpm":76.3,"bpm_ok":1,"pnn50":44.4,"pnn50_ok":1,"alarm":0,"cause":"none","clock_ok":1,"crc":"ADAE"}
+{"seq":84,"time":"2026-11-30T02:30:46","device":"CMK-B2AE8559","session":8,"bpm":76.9,"bpm_ok":1,"pnn50":44.4,"pnn50_ok":1,"alarm":0,"cause":"none","clock_ok":1,"crc":"B088"}
+{"seq":85,"time":"2026-11-30T02:30:47","device":"CMK-B2AE8559","session":8,"bpm":78.7,"bpm_ok":1,"pnn50":44.4,"pnn50_ok":1,"alarm":0,"cause":"none","clock_ok":1,"crc":"5442"}
+{"seq":86,"time":"2026-11-30T02:30:48","device":"CMK-B2AE8559","session":8,"bpm":77.8,"bpm_ok":1,"pnn50":35.9,"pnn50_ok":1,"alarm":0,"cause":"none","clock_ok":1,"crc":"058E"}
+{"seq":87,"time":"2026-11-30T02:30:49","device":"CMK-B2AE8559","session":8,"bpm":78.6,"bpm_ok":1,"pnn50":35.9,"pnn50_ok":1,"alarm":0,"cause":"none","clock_ok":1,"crc":"34B2"}
+{"seq":88,"time":"2026-11-30T02:30:50","device":"CMK-B2AE8559","session":8,"bpm":78.3,"bpm_ok":1,"pnn50":35.9,"pnn50_ok":1,"alarm":0,"cause":"none","clock_ok":1,"crc":"7F61"}
+{"seq":89,"time":"2026-11-30T02:30:51","device":"CMK-B2AE8559","session":8,"bpm":78.7,"bpm_ok":1,"pnn50":35.9,"pnn50_ok":1,"alarm":0,"cause":"none","clock_ok":1,"crc":"B48A"}
+{"seq":90,"time":"2026-11-30T02:30:52","device":"CMK-B2AE8559","session":8,"bpm":76.5,"bpm_ok":1,"pnn50":35.9,"pnn50_ok":1,"alarm":0,"cause":"none","clock_ok":1,"crc":"042F"}
+{"seq":91,"time":"2026-11-30T02:30:53","device":"CMK-B2AE8559","session":8,"bpm":77.6,"bpm_ok":1,"pnn50":33.3,"pnn50_ok":1,"alarm":0,"cause":"none","clock_ok":1,"crc":"3608"}
+{"seq":92,"time":"2026-11-30T02:30:54","device":"CMK-B2AE8559","session":8,"bpm":80.6,"bpm_ok":1,"pnn50":33.3,"pnn50_ok":1,"alarm":0,"cause":"none","clock_ok":1,"crc":"7E97"}
+{"seq":93,"time":"2026-11-30T02:30:55","device":"CMK-B2AE8559","session":8,"bpm":83.5,"bpm_ok":1,"pnn50":33.3,"pnn50_ok":1,"alarm":0,"cause":"none","clock_ok":1,"crc":"E158"}
+{"seq":94,"time":"2026-11-30T02:30:56","device":"CMK-B2AE8559","session":8,"bpm":83.5,"bpm_ok":1,"pnn50":33.3,"pnn50_ok":1,"alarm":0,"cause":"none","clock_ok":1,"crc":"C05F"}
+{"seq":95,"time":"2026-11-30T02:30:57","device":"CMK-B2AE8559","session":8,"bpm":81.3,"bpm_ok":1,"pnn50":33.3,"pnn50_ok":1,"alarm":0,"cause":"none","clock_ok":1,"crc":"1C66"}
+{"seq":96,"time":"2026-11-30T02:30:58","device":"CMK-B2AE8559","session":8,"bpm":80.4,"bpm_ok":1,"pnn50":33.3,"pnn50_ok":1,"alarm":0,"cause":"none","clock_ok":1,"crc":"D86B"}
+{"seq":97,"time":"2026-11-30T02:30:59","device":"CMK-B2AE8559","session":8,"bpm":79.4,"bpm_ok":1,"pnn50":33.3,"pnn50_ok":1,"alarm":0,"cause":"none","clock_ok":1,"crc":"0E95"}
+{"seq":98,"time":"2026-11-30T02:31:00","device":"CMK-B2AE8559","session":8,"bpm":78.3,"bpm_ok":1,"pnn50":33.3,"pnn50_ok":1,"alarm":0,"cause":"none","clock_ok":1,"crc":"708F"}
+{"seq":99,"time":"2026-11-30T02:31:01","device":"CMK-B2AE8559","session":8,"bpm":74.8,"bpm_ok":1,"pnn50":33.3,"pnn50_ok":1,"alarm":0,"cause":"none","clock_ok":1,"crc":"B988"}
+{"seq":100,"time":"2026-11-30T02:31:02","device":"CMK-B2AE8559","session":8,"bpm":73.9,"bpm_ok":1,"pnn50":33.3,"pnn50_ok":1,"alarm":0,"cause":"none","clock_ok":1,"crc":"EA25"}
+{"seq":101,"time":"2026-11-30T02:31:03","device":"CMK-B2AE8559","session":8,"bpm":75.7,"bpm_ok":1,"pnn50":25.6,"pnn50_ok":1,"alarm":0,"cause":"none","clock_ok":1,"crc":"6AA3"}
+{"seq":102,"time":"2026-11-30T02:31:04","device":"CMK-B2AE8559","session":8,"bpm":79.0,"bpm_ok":1,"pnn50":25.6,"pnn50_ok":1,"alarm":0,"cause":"none","clock_ok":1,"crc":"F6E4"}
+{"seq":103,"time":"2026-11-30T02:31:05","device":"CMK-B2AE8559","session":8,"bpm":81.1,"bpm_ok":1,"pnn50":25.6,"pnn50_ok":1,"alarm":0,"cause":"none","clock_ok":1,"crc":"2BF3"}
+{"seq":104,"time":"2026-11-30T02:31:06","device":"CMK-B2AE8559","session":8,"bpm":80.7,"bpm_ok":1,"pnn50":25.6,"pnn50_ok":1,"alarm":0,"cause":"none","clock_ok":1,"crc":"3B02"}
+{"seq":105,"time":"2026-11-30T02:31:07","device":"CMK-B2AE8559","session":8,"bpm":80.7,"bpm_ok":1,"pnn50":25.6,"pnn50_ok":1,"alarm":0,"cause":"none","clock_ok":1,"crc":"B8F6"}
+{"seq":106,"time":"2026-11-30T02:31:08","device":"CMK-B2AE8559","session":8,"bpm":80.7,"bpm_ok":1,"pnn50":21.1,"pnn50_ok":1,"alarm":0,"cause":"none","clock_ok":1,"crc":"66FC"}
+{"seq":107,"time":"2026-11-30T02:31:09","device":"CMK-B2AE8559","session":8,"bpm":0.0,"bpm_ok":0,"pnn50":0.0,"pnn50_ok":0,"alarm":0,"cause":"none","clock_ok":1,"crc":"8099"}
+{"seq":108,"time":"2026-11-30T02:31:10","device":"CMK-B2AE8559","session":8,"bpm":0.0,"bpm_ok":0,"pnn50":0.0,"pnn50_ok":0,"alarm":0,"cause":"none","clock_ok":1,"crc":"1282"}
+{"seq":109,"time":"2026-11-30T02:31:11","device":"CMK-B2AE8559","session":8,"bpm":0.0,"bpm_ok":0,"pnn50":0.0,"pnn50_ok":0,"alarm":0,"cause":"none","clock_ok":1,"crc":"792C"}
+{"seq":110,"time":"2026-11-30T02:31:12","device":"CMK-B2AE8559","session":8,"bpm":0.0,"bpm_ok":0,"pnn50":0.0,"pnn50_ok":0,"alarm":0,"cause":"none","clock_ok":1,"crc":"C2CF"}
+{"seq":111,"time":"2026-11-30T02:31:13","device":"CMK-B2AE8559","session":8,"bpm":0.0,"bpm_ok":0,"pnn50":0.0,"pnn50_ok":0,"alarm":0,"cause":"none","clock_ok":1,"crc":"A961"}
+{"seq":112,"time":"2026-11-30T02:31:14","device":"CMK-B2AE8559","session":8,"bpm":0.0,"bpm_ok":0,"pnn50":0.0,"pnn50_ok":0,"alarm":0,"cause":"none","clock_ok":1,"crc":"F4DC"}
+OK END records=112 ok=112 damaged=0
+EVT READY sd=OK clock=SET settings=loaded store=BOTH output=TEXT fw=1.1 - type HELP
+OK logged in, live data on
+OK time=2026-11-30T02:38:30 clock_ok=1
+OK INTERVAL saved
+OK sessions:
+  S0001   CSV 1431 bytes     JSON 3499 bytes
+  S0002   CSV 333 bytes      JSON 609 bytes
+  S0003   CSV 1038 bytes     JSON 2261 bytes
+  S0004   CSV 653 bytes      JSON 1222 bytes
+  S0005   CSV 3633 bytes     JSON 9216 bytes
+  S0006   CSV -              JSON -
+  S0007   CSV 1622 bytes     JSON 3649 bytes
+  S0008   CSV 7501 bytes     JSON 19515 bytes
+OK 8 sessions
+ERR use READ <session> [count] [TEXT|CSV|JSON]
+OK BEGIN S0001.CSV as TEXT
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+# UNIT TEST session test, 20 records
+#    1  14:00:01   BPM  60.1   pNN50  10.1 %   OK                 | CMK-UNITTEST S1 crc 7350
+#    2  14:00:02   BPM  60.2   pNN50  10.2 %   OK                 | CMK-UNITTEST S1 crc 90F2
+#    3  14:00:03   BPM  60.3   pNN50  10.3 %   OK                 | CMK-UNITTEST S1 crc CE6C
+#    4  14:00:04   BPM  60.4   pNN50  10.4 %   OK                 | CMK-UNITTEST S1 crc 4797
+#    5  14:00:05   BPM  60.5   pNN50  10.5 %   OK                 | CMK-UNITTEST S1 crc 1909
+#    6  14:00:06   BPM  60.6   pNN50  10.6 %   OK                 | CMK-UNITTEST S1 crc FAAB
+#    7  14:00:07   BPM  60.7   pNN50  10.7 %   ALARM BPM_HIGH     | CMK-UNITTEST S1 crc 0E0A
+#    8  14:00:08   BPM  60.8   pNN50  10.8 %   OK                 | CMK-UNITTEST S1 crc F97C
+#    9  14:00:09   BPM  60.9   pNN50  10.9 %   OK                 | CMK-UNITTEST S1 crc A7E2
+#   10  14:00:10   BPM  61.0   pNN50  11.0 %   OK                 | CMK-UNITTEST S1 crc 97B2
+#   11  14:00:11   BPM  61.1   pNN50  11.1 %   OK                 | CMK-UNITTEST S1 crc C92C
+#   12  14:00:12   BPM  61.2   pNN50  11.2 %   OK                 | CMK-UNITTEST S1 crc 2A8E
+#   13  14:00:13   BPM  61.3   pNN50  11.3 %   OK                 | CMK-UNITTEST S1 crc 7410
+#   14  14:00:14   BPM  61.4   pNN50  11.4 %   ALARM BPM_HIGH     | CMK-UNITTEST S1 crc F6D3
+#   15  14:00:15   BPM  61.5   pNN50  11.5 %   OK                 | CMK-UNITTEST S1 crc A375
+#   16  14:00:16   BPM  61.6   pNN50  11.6 %   OK                 | CMK-UNITTEST S1 crc 40D7
+#   17  14:00:17   BPM  61.7   pNN50  11.7 %   OK                 | CMK-UNITTEST S1 crc 1E49
+#   18  14:00:18   BPM  61.8   pNN50  11.8 %   OK                 | CMK-UNITTEST S1 crc 4300
+#   19  14:00:19   BPM  61.9   pNN50  11.9 %   OK                 | CMK-UNITTEST S1 crc 1D9E
+#   20  14:00:20   BPM  62.0   pNN50  12.0 %   OK                 | CMK-UNITTEST S1 crc 8A17
+OK END records=20 ok=20 damaged=0
+ERR not running
+OK logged in, live data on
+OK time=2026-11-30T02:42:00 clock_ok=1
+OK started, session 9, files S0009.CSV and S0009.JSN
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #    1  02:42:10   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S9 crc A41E
+LIVE #    2  02:42:11   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S9 crc E05B
+LIVE #    3  02:42:12   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S9 crc 7342
+LIVE #    4  02:42:13   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S9 crc 68D1
+LIVE #    5  02:42:14   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S9 crc 1A87
+LIVE #    6  02:42:15   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S9 crc 5EC2
+LIVE #    7  02:42:16   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S9 crc CDDB
+LIVE #    8  02:42:17   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S9 crc 69E4
+LIVE #    9  02:42:18   BPM  70.8   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S9 crc 4520
+LIVE #   10  02:42:19   BPM  70.8   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S9 crc 69C6
+LIVE #   11  02:42:20   BPM  70.8   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S9 crc 25CA
+LIVE #   12  02:42:21   BPM  70.8   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S9 crc 688A
+LIVE #   13  02:42:22   BPM  73.6   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S9 crc 6D0E
+LIVE #   14  02:42:23   BPM  76.1   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S9 crc 4EFE
+LIVE #   15  02:42:24   BPM  78.1   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S9 crc 4638
+LIVE #   16  02:42:25   BPM  77.2   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S9 crc 3EAA
+LIVE #   17  02:42:26   BPM  75.1   pNN50  --.- %   OK (pNN50 pending) | CMK-B2AE8559 S9 crc FF64
+EVT STOPPED (button)
+OK INTERVAL saved
+OK sessions:
+  S0001   CSV 1431 bytes     JSON 3499 bytes
+  S0002   CSV 333 bytes      JSON 609 bytes
+  S0003   CSV 1038 bytes     JSON 2261 bytes
+  S0004   CSV 653 bytes      JSON 1222 bytes
+  S0005   CSV 3633 bytes     JSON 9216 bytes
+  S0006   CSV -              JSON -
+  S0007   CSV 1622 bytes     JSON 3649 bytes
+  S0008   CSV 7501 bytes     JSON 19515 bytes
+  S0009   CSV 260 bytes      JSON 174 bytes
+OK 9 sessions
+OK BEGIN S0001.CSV as TEXT
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+# UNIT TEST session test, 20 records
+#    1  14:00:01   BPM  60.1   pNN50  10.1 %   OK                 | CMK-UNITTEST S1 crc 7350
+#    2  14:00:02   BPM  60.2   pNN50  10.2 %   OK                 | CMK-UNITTEST S1 crc 90F2
+#    3  14:00:03   BPM  60.3   pNN50  10.3 %   OK                 | CMK-UNITTEST S1 crc CE6C
+#    4  14:00:04   BPM  60.4   pNN50  10.4 %   OK                 | CMK-UNITTEST S1 crc 4797
+#    5  14:00:05   BPM  60.5   pNN50  10.5 %   OK                 | CMK-UNITTEST S1 crc 1909
+#    6  14:00:06   BPM  60.6   pNN50  10.6 %   OK                 | CMK-UNITTEST S1 crc FAAB
+#    7  14:00:07   BPM  60.7   pNN50  10.7 %   ALARM BPM_HIGH     | CMK-UNITTEST S1 crc 0E0A
+#    8  14:00:08   BPM  60.8   pNN50  10.8 %   OK                 | CMK-UNITTEST S1 crc F97C
+#    9  14:00:09   BPM  60.9   pNN50  10.9 %   OK                 | CMK-UNITTEST S1 crc A7E2
+#   10  14:00:10   BPM  61.0   pNN50  11.0 %   OK                 | CMK-UNITTEST S1 crc 97B2
+#   11  14:00:11   BPM  61.1   pNN50  11.1 %   OK                 | CMK-UNITTEST S1 crc C92C
+#   12  14:00:12   BPM  61.2   pNN50  11.2 %   OK                 | CMK-UNITTEST S1 crc 2A8E
+#   13  14:00:13   BPM  61.3   pNN50  11.3 %   OK                 | CMK-UNITTEST S1 crc 7410
+#   14  14:00:14   BPM  61.4   pNN50  11.4 %   ALARM BPM_HIGH     | CMK-UNITTEST S1 crc F6D3
+#   15  14:00:15   BPM  61.5   pNN50  11.5 %   OK                 | CMK-UNITTEST S1 crc A375
+#   16  14:00:16   BPM  61.6   pNN50  11.6 %   OK                 | CMK-UNITTEST S1 crc 40D7
+#   17  14:00:17   BPM  61.7   pNN50  11.7 %   OK                 | CMK-UNITTEST S1 crc 1E49
+#   18  14:00:18   BPM  61.8   pNN50  11.8 %   OK                 | CMK-UNITTEST S1 crc 4300
+#   19  14:00:19   BPM  61.9   pNN50  11.9 %   OK                 | CMK-UNITTEST S1 crc 1D9E
+#   20  14:00:20   BPM  62.0   pNN50  12.0 %   OK                 | CMK-UNITTEST S1 crc 8A17
+OK END records=20 ok=20 damaged=0
+OK started, session 10, files S0010.CSV and S0010.JSN
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #    1  02:43:49   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S10 crc 7539
+LIVE #    2  02:43:50   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S10 crc 4AEC
+LIVE #    3  02:43:51   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S10 crc 3921
+LIVE #    4  02:43:52   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S10 crc D06C
+LIVE #    5  02:43:53   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S10 crc A3A1
+LIVE #    6  02:43:54   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S10 crc 95F9
+LIVE #    7  02:43:55   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S10 crc E634
+LIVE #    8  02:43:56   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S10 crc F54D
+LIVE #    9  02:43:57   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S10 crc 8680
+LIVE #   10  02:43:58   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S10 crc 8541
+LIVE #   11  02:43:59   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S10 crc F68C
+LIVE #   12  02:44:00   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S10 crc 4932
+LIVE #   13  02:44:01   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S10 crc 3AFF
+LIVE #   14  02:44:02   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S10 crc D3B2
+LIVE #   15  02:44:03   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S10 crc A07F
+LIVE #   16  02:44:04   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S10 crc 9627
+LIVE #   17  02:44:05   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S10 crc E5EA
+LIVE #   18  02:44:06   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S10 crc F693
+LIVE #   19  02:44:07   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S10 crc 855E
+EVT STOPPED (button)
+EVT STARTED (button)
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #    1  02:56:17   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc 3635
+LIVE #    2  02:56:18   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc 5452
+LIVE #    3  02:56:19   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc 279F
+LIVE #    4  02:56:20   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc 2804
+LIVE #    5  02:56:21   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc 5BC9
+LIVE #    6  02:56:22   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc CF9E
+LIVE #    7  02:56:23   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc BC53
+LIVE #    8  02:56:24   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc 0D25
+LIVE #    9  02:56:25   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc 7EE8
+LIVE #   10  02:56:26   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc 8B19
+LIVE #   11  02:56:27   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc F8D4
+LIVE #   12  02:56:28   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc 9AB3
+LIVE #   13  02:56:29   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc E97E
+LIVE #   14  02:56:30   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc ABB1
+LIVE #   15  02:56:31   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc D87C
+LIVE #   16  02:56:31   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc 71A7
+LIVE #   17  02:56:32   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc DB7D
+LIVE #   18  02:56:33   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc 1113
+LIVE #   19  02:56:33   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc 8645
+LIVE #   20  02:56:34   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc 8B67
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #   21  02:56:34   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc 1C31
+LIVE #   22  02:56:35   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc 5171
+LIVE #   23  02:56:36   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc FBAB
+LIVE #   24  02:56:36   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc 2F6A
+LIVE #   25  02:56:37   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc 5CA7
+LIVE #   26  02:56:37   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc F57C
+LIVE #   27  02:56:38   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc A996
+LIVE #   28  02:56:39   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc 63F8
+LIVE #   29  02:56:39   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc F4AE
+LIVE #   30  02:56:40   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc 7D60
+LIVE #   31  02:56:40   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc EA36
+LIVE #   32  02:56:41   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc A776
+LIVE #   33  02:56:41   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc 3020
+LIVE #   34  02:56:42   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc D96D
+LIVE #   35  02:56:43   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc AAA0
+LIVE #   36  02:56:43   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc 037B
+LIVE #   37  02:56:44   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc 0BAE
+LIVE #   38  02:56:44   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc 255B
+LIVE #   39  02:56:45   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc 5696
+LIVE #   40  02:56:46   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc 4C81
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #   41  02:56:46   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc DBD7
+LIVE #   42  02:56:47   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc 9697
+LIVE #   43  02:56:47   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc 01C1
+LIVE #   44  02:56:48   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc 1EBC
+LIVE #   45  02:56:49   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc 6D71
+LIVE #   46  02:56:49   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc C4AA
+LIVE #   47  02:56:50   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc C5F2
+LIVE #   48  02:56:50   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc EB07
+LIVE #   49  02:56:51   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc 98CA
+LIVE #   50  02:56:51   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc 50F6
+LIVE #   51  02:56:52   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc FA2C
+LIVE #   52  02:56:53   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc B76C
+LIVE #   53  02:56:53   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc 203A
+LIVE #   54  02:56:54   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc 6B78
+LIVE #   55  02:56:54   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc FC2E
+LIVE #   56  02:56:55   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc B16E
+LIVE #   57  02:56:56   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc 1BB4
+LIVE #   58  02:56:56   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc 3541
+LIVE #   59  02:56:57   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc 468C
+LIVE #   60  02:56:57   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc D42D
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #   61  02:56:58   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc 88C7
+LIVE #   62  02:56:59   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc C587
+LIVE #   63  02:56:59   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc 52D1
+LIVE #   64  02:57:00   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc 3256
+LIVE #   65  02:57:00   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc A500
+LIVE #   66  02:57:01   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc E840
+LIVE #   67  02:57:01   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc 7F16
+LIVE #   68  02:57:02   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc 6C6F
+LIVE #   69  02:57:03   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc 1FA2
+LIVE #   70  02:57:03   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc D79E
+LIVE #   71  02:57:04   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc DF4B
+LIVE #   72  02:57:04   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc 7690
+LIVE #   73  02:57:05   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc 055D
+LIVE #   74  02:57:06   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc EC10
+LIVE #   75  02:57:06   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc 7B46
+LIVE #   76  02:57:07   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc 3606
+LIVE #   77  02:57:07   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc A150
+LIVE #   78  02:57:08   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc 4419
+LIVE #   79  02:57:09   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc 37D4
+LIVE #   80  02:57:09   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc 6A1A
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #   81  02:57:10   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc 6B42
+LIVE #   82  02:57:10   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc C299
+LIVE #   83  02:57:11   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc B154
+LIVE #   84  02:57:11   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc 6595
+LIVE #   85  02:57:12   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc CF4F
+LIVE #   86  02:57:13   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc 820F
+LIVE #   87  02:57:13   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc 1559
+LIVE #   88  02:57:14   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc A42F
+LIVE #   89  02:57:15   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc D7E2
+LIVE #   90  02:57:15   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc 1FDE
+LIVE #   91  02:57:16   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc B504
+LIVE #   92  02:57:16   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc 1CDF
+LIVE #   93  02:57:17   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S11 crc 6F12
+EVT STOPPED (button)
+EVT STARTED (button)
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #    1  02:57:29   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 7C64
+LIVE #    2  02:57:29   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc D5BF
+LIVE #    3  02:57:30   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc D4E7
+LIVE #    4  02:57:30   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 0026
+LIVE #    5  02:57:31   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 73EB
+LIVE #    6  02:57:32   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc E7BC
+LIVE #    7  02:57:32   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 70EA
+LIVE #    8  02:57:33   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc BA84
+LIVE #    9  02:57:33   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 2DD2
+LIVE #   10  02:57:34   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 7A2C
+LIVE #   11  02:57:34   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc ED7A
+LIVE #   12  02:57:35   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc A03A
+LIVE #   13  02:57:36   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 0AE0
+LIVE #   14  02:57:36   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc DE21
+LIVE #   15  02:57:37   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc ADEC
+LIVE #   16  02:57:37   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 0437
+LIVE #   17  02:57:38   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 58DD
+LIVE #   18  02:57:38   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 7628
+LIVE #   19  02:57:39   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 05E5
+LIVE #   20  02:57:40   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc D6B6
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #   21  02:57:40   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 41E0
+LIVE #   22  02:57:41   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 0CA0
+LIVE #   23  02:57:42   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc A67A
+LIVE #   24  02:57:42   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 72BB
+LIVE #   25  02:57:43   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 0176
+LIVE #   26  02:57:43   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc A8AD
+LIVE #   27  02:57:44   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc A078
+LIVE #   28  02:57:45   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 6A16
+LIVE #   29  02:57:45   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc FD40
+LIVE #   30  02:57:46   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 08F0
+LIVE #   31  02:57:46   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 9FA6
+LIVE #   32  02:57:47   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc D2E6
+LIVE #   33  02:57:48   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 8E0C
+LIVE #   34  02:57:48   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 5ACD
+LIVE #   35  02:57:49   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 2900
+LIVE #   36  02:57:49   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 80DB
+LIVE #   37  02:57:50   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 8183
+LIVE #   38  02:57:50   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc AF76
+LIVE #   39  02:57:51   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc DCBB
+LIVE #   40  02:57:52   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc C6AC
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #   41  02:57:52   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 51FA
+LIVE #   42  02:57:53   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 1CBA
+LIVE #   43  02:57:53   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 8BEC
+LIVE #   44  02:57:54   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc C0AE
+LIVE #   45  02:57:54   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 57F8
+LIVE #   46  02:57:55   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 1AB8
+LIVE #   47  02:57:56   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc B062
+LIVE #   48  02:57:56   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 9E97
+LIVE #   49  02:57:57   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc ED5A
+LIVE #   50  02:57:57   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 2566
+LIVE #   51  02:57:58   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 798C
+LIVE #   52  02:57:59   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 34CC
+LIVE #   53  02:57:59   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc A39A
+LIVE #   54  02:58:00   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc F69B
+LIVE #   55  02:58:00   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 61CD
+LIVE #   56  02:58:01   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 2C8D
+LIVE #   57  02:58:02   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 8657
+LIVE #   58  02:58:02   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc A8A2
+LIVE #   59  02:58:03   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc DB6F
+LIVE #   60  02:58:03   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 49CE
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #   61  02:58:04   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 411B
+LIVE #   62  02:58:05   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 0C5B
+LIVE #   63  02:58:05   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 9B0D
+LIVE #   64  02:58:06   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 7240
+LIVE #   65  02:58:06   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc E516
+LIVE #   66  02:58:07   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc A856
+LIVE #   67  02:58:07   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 3F00
+LIVE #   68  02:58:08   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc DA49
+LIVE #   69  02:58:09   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc A984
+LIVE #   70  02:58:09   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 61B8
+LIVE #   71  02:58:10   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 60E0
+LIVE #   72  02:58:10   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc C93B
+LIVE #   73  02:58:11   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc BAF6
+LIVE #   74  02:58:11   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 6E37
+LIVE #   75  02:58:12   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc C4ED
+LIVE #   76  02:58:13   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 89AD
+LIVE #   77  02:58:13   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 1EFB
+LIVE #   78  02:58:14   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc AF8D
+LIVE #   79  02:58:15   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc DC40
+LIVE #   80  02:58:15   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 818E
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #   81  02:58:16   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 2B54
+LIVE #   82  02:58:16   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 828F
+LIVE #   83  02:58:17   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc F142
+LIVE #   84  02:58:18   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc EE3F
+LIVE #   85  02:58:18   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 7969
+LIVE #   86  02:58:19   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 3429
+LIVE #   87  02:58:19   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc A37F
+LIVE #   88  02:58:20   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 56D0
+LIVE #   89  02:58:21   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 251D
+LIVE #   90  02:58:21   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc ED21
+LIVE #   91  02:58:22   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 47FB
+LIVE #   92  02:58:22   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc EE20
+LIVE #   93  02:58:23   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 9DED
+LIVE #   94  02:58:23   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 492C
+LIVE #   95  02:58:24   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 41F9
+LIVE #   96  02:58:25   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 0CB9
+LIVE #   97  02:58:25   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 9BEF
+LIVE #   98  02:58:26   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 8896
+LIVE #   99  02:58:26   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 1FC0
+LIVE #  100  02:58:27   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc B37D
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #  101  02:58:27   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 242B
+LIVE #  102  02:58:28   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 464C
+LIVE #  103  02:58:29   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 3581
+LIVE #  104  02:58:29   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc E140
+LIVE #  105  02:58:30   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc E018
+LIVE #  106  02:58:30   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 49C3
+LIVE #  107  02:58:31   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 3A0E
+LIVE #  108  02:58:32   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 2977
+LIVE #  109  02:58:32   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc BE21
+LIVE #  110  02:58:33   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 9286
+LIVE #  111  02:58:33   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 05D0
+LIVE #  112  02:58:34   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 3388
+LIVE #  113  02:58:35   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 4045
+LIVE #  114  02:58:35   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 9484
+LIVE #  115  02:58:36   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 3E5E
+LIVE #  116  02:58:36   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 9785
+LIVE #  117  02:58:37   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc E448
+LIVE #  118  02:58:38   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 0101
+LIVE #  119  02:58:38   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 9657
+LIVE #  120  02:58:39   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc E06D
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #  121  02:58:39   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 773B
+LIVE #  122  02:58:40   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 9F12
+LIVE #  123  02:58:40   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 0844
+LIVE #  124  02:58:41   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 381E
+LIVE #  125  02:58:42   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 92C4
+LIVE #  126  02:58:42   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 3B1F
+LIVE #  127  02:58:43   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 48D2
+LIVE #  128  02:58:43   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 6627
+LIVE #  129  02:58:44   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 6EF2
+LIVE #  130  02:58:44   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc A6CE
+LIVE #  131  02:58:45   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc D503
+LIVE #  132  02:58:46   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 4154
+LIVE #  133  02:58:46   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc D602
+LIVE #  134  02:58:47   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc E658
+LIVE #  135  02:58:47   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 710E
+LIVE #  136  02:58:48   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 1369
+LIVE #  137  02:58:49   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 60A4
+LIVE #  138  02:58:49   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 4E51
+LIVE #  139  02:58:50   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 4F09
+LIVE #  140  02:58:50   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 6892
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #  141  02:58:51   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 1B5F
+LIVE #  142  02:58:52   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 8F08
+LIVE #  143  02:58:52   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 185E
+LIVE #  144  02:58:53   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 2804
+LIVE #  145  02:58:54   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 20D1
+LIVE #  146  02:58:54   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 890A
+LIVE #  147  02:58:55   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc FAC7
+LIVE #  148  02:58:55   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc D432
+LIVE #  149  02:58:56   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 7EE8
+LIVE #  150  02:58:56   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc B6D4
+LIVE #  151  02:58:57   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc C519
+LIVE #  152  02:58:58   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc A77E
+LIVE #  153  02:58:58   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 3028
+LIVE #  154  02:58:59   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 0072
+LIVE #  155  02:58:59   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 9724
+LIVE #  156  02:59:00   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 8AB9
+LIVE #  157  02:59:00   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 1DEF
+LIVE #  158  02:59:01   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc D781
+LIVE #  159  02:59:02   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 7D5B
+LIVE #  160  02:59:02   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc EFFA
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #  161  02:59:03   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 9C37
+LIVE #  162  02:59:03   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 35EC
+LIVE #  163  02:59:04   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 3D39
+LIVE #  164  02:59:05   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 0D63
+LIVE #  165  02:59:05   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 9A35
+LIVE #  166  02:59:06   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 0E62
+LIVE #  167  02:59:06   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 9934
+LIVE #  168  02:59:07   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 535A
+LIVE #  169  02:59:08   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 0FB0
+LIVE #  170  02:59:08   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc C78C
+LIVE #  171  02:59:09   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc B441
+LIVE #  172  02:59:09   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 1D9A
+LIVE #  173  02:59:10   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 1CC2
+LIVE #  174  02:59:11   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 2C98
+LIVE #  175  02:59:11   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc BBCE
+LIVE #  176  02:59:12   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 2F99
+LIVE #  177  02:59:12   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc B8CF
+LIVE #  178  02:59:13   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 72A1
+LIVE #  179  02:59:13   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc E5F7
+LIVE #  180  02:59:14   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 27BA
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #  181  02:59:15   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 5477
+LIVE #  182  02:59:15   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc FDAC
+LIVE #  183  02:59:16   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 5776
+LIVE #  184  02:59:16   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 83B7
+LIVE #  185  02:59:17   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc F07A
+LIVE #  186  02:59:17   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 59A1
+LIVE #  187  02:59:18   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 054B
+LIVE #  188  02:59:19   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc CF25
+LIVE #  189  02:59:19   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 5873
+LIVE #  190  02:59:20   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 4B15
+LIVE #  191  02:59:20   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc DC43
+LIVE #  192  02:59:21   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 9103
+LIVE #  193  02:59:22   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 3BD9
+LIVE #  194  02:59:22   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc EF18
+LIVE #  195  02:59:23   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 9CD5
+LIVE #  196  02:59:23   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 350E
+LIVE #  197  02:59:24   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 3DDB
+LIVE #  198  02:59:25   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc F7B5
+LIVE #  199  02:59:25   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 60E3
+LIVE #  200  02:59:26   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 32F6
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #  201  02:59:26   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc A5A0
+LIVE #  202  02:59:27   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc E8E0
+LIVE #  203  02:59:28   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc B40A
+LIVE #  204  02:59:28   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 60CB
+LIVE #  205  02:59:29   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 1306
+LIVE #  206  02:59:29   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc BADD
+LIVE #  207  02:59:30   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc BB85
+LIVE #  208  02:59:31   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 71EB
+LIVE #  209  02:59:31   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc E6BD
+LIVE #  210  02:59:32   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 130D
+LIVE #  211  02:59:32   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 845B
+LIVE #  212  02:59:33   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc C91B
+LIVE #  213  02:59:33   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 5E4D
+LIVE #  214  02:59:34   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 150F
+LIVE #  215  02:59:35   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 66C2
+LIVE #  216  02:59:35   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc CF19
+LIVE #  217  02:59:36   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 65C3
+LIVE #  218  02:59:36   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 4B36
+LIVE #  219  02:59:37   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 38FB
+LIVE #  220  02:59:38   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 61E6
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #  221  02:59:38   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc F6B0
+LIVE #  222  02:59:39   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc BBF0
+LIVE #  223  02:59:39   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 2CA6
+LIVE #  224  02:59:40   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc B995
+LIVE #  225  02:59:41   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc CA58
+LIVE #  226  02:59:41   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 6383
+LIVE #  227  02:59:42   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc C959
+LIVE #  228  02:59:42   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc E7AC
+LIVE #  229  02:59:43   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 9461
+LIVE #  230  02:59:44   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc C3DE
+LIVE #  231  02:59:44   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 5488
+LIVE #  232  02:59:45   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 19C8
+LIVE #  233  02:59:45   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 8E9E
+LIVE #  234  02:59:46   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 67D3
+LIVE #  235  02:59:46   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc F085
+LIVE #  236  02:59:47   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc BDC5
+LIVE #  237  02:59:48   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc E12F
+LIVE #  238  02:59:48   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc CFDA
+LIVE #  239  02:59:49   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc BC17
+LIVE #  240  02:59:49   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 9B8C
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #  241  02:59:50   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 9AD4
+LIVE #  242  02:59:50   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 330F
+LIVE #  243  02:59:51   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 40C2
+LIVE #  244  02:59:52   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc A98F
+LIVE #  245  02:59:52   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 3ED9
+LIVE #  246  02:59:53   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 7399
+LIVE #  247  02:59:53   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc E4CF
+LIVE #  248  02:59:54   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 55B9
+LIVE #  249  02:59:55   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 2674
+LIVE #  250  02:59:55   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc EE48
+LIVE #  251  02:59:56   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 4492
+LIVE #  252  02:59:56   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc ED49
+LIVE #  253  02:59:57   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 9E84
+LIVE #  254  02:59:58   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 81F9
+LIVE #  255  02:59:58   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 16AF
+LIVE #  256  02:59:59   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 5BEF
+LIVE #  257  02:59:59   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc CCB9
+LIVE #  258  03:00:00   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 6BBF
+LIVE #  259  03:00:01   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 1872
+LIVE #  260  03:00:01   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 8AD3
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #  261  03:00:02   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 2009
+LIVE #  262  03:00:02   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 89D2
+LIVE #  263  03:00:03   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc FA1F
+LIVE #  264  03:00:04   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc B15D
+LIVE #  265  03:00:04   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 260B
+LIVE #  266  03:00:05   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 6B4B
+LIVE #  267  03:00:05   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc FC1D
+LIVE #  268  03:00:06   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc EF64
+LIVE #  269  03:00:06   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 7832
+LIVE #  270  03:00:07   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 5495
+LIVE #  271  03:00:08   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 087F
+LIVE #  272  03:00:08   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc A1A4
+LIVE #  273  03:00:09   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc D269
+LIVE #  274  03:00:09   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 06A8
+LIVE #  275  03:00:10   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 07F0
+LIVE #  276  03:00:10   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc AE2B
+LIVE #  277  03:00:11   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc DDE6
+LIVE #  278  03:00:12   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc CE9F
+LIVE #  279  03:00:12   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 59C9
+LIVE #  280  03:00:13   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc E09C
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #  281  03:00:13   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 77CA
+LIVE #  282  03:00:14   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 4192
+LIVE #  283  03:00:15   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 325F
+LIVE #  284  03:00:15   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc E69E
+LIVE #  285  03:00:16   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 4C44
+LIVE #  286  03:00:17   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 0104
+LIVE #  287  03:00:17   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 9652
+LIVE #  288  03:00:18   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 731B
+LIVE #  289  03:00:18   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc E44D
+LIVE #  290  03:00:19   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc C8EA
+LIVE #  291  03:00:19   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 5FBC
+LIVE #  292  03:00:20   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 2D3D
+LIVE #  293  03:00:21   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 5EF0
+LIVE #  294  03:00:21   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 8A31
+LIVE #  295  03:00:22   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 20EB
+LIVE #  296  03:00:22   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 8930
+LIVE #  297  03:00:23   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc FAFD
+LIVE #  298  03:00:23   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc D408
+LIVE #  299  03:00:24   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc DCDD
+LIVE #  300  03:00:25   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 3160
+#  seq  time       pulse       HRV             state              | source  (? after time = clock not set)
+LIVE #  301  03:00:25   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc A636
+LIVE #  302  03:00:26   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc 3261
+LIVE #  303  03:00:26   BPM  --.-   pNN50  --.- %   NO VALID PULSE     | CMK-B2AE8559 S12 crc A537
+EVT READY sd=OK clock=NOT_SET settings=loaded store=BOTH output=TEXT - set the clock with TIME before START fw=1.1 - type HELP
+EVT READY sd=OK clock=NOT_SET settings=loaded store=BOTH output=TEXT - set the clock with TIME before START fw=1.1 - type HELP
+EVT READY sd=OK clock=NOT_SET settings=loaded store=BOTH output=TEXT - set the clock with TIME before START fw=1.1 - type HELP
